@@ -1,0 +1,10 @@
+﻿# 全部脚本退出码核对（PowerShell 5.1 / Python 3.11.9 / Node v26.13.1）
+EXIT=0	python scripts/enum_pages.py
+EXIT=0	python scripts/extract_keys.py
+EXIT=0	python scripts/scan_jargon.py
+EXIT=0	python scripts/check_copy.py
+EXIT=0	python scripts/check_copy.py --rehearsal
+EXIT=0	python scripts/build_issues.py
+EXIT=0	python scripts/build_reports.py
+EXIT=0	python scripts/build_pdf.py
+EXIT=0	npx tsc -p tsconfig.json --noEmit

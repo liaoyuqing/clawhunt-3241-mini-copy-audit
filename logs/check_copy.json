@@ -6,8 +6,8 @@
     "btn_nonverb": 12,
     "btn_vague": 1,
     "empty": 8,
-    "err_nonext": 16,
     "err_internal": 2,
+    "err_nonext": 16,
     "auth_nofreq": 2,
     "auth_vague": 3,
     "overheat": 1,
@@ -146,6 +146,18 @@
         "text": "暂无数据"
       }
     ],
+    "err_internal": [
+      {
+        "page": "pages/apply-detail/index",
+        "key": "applyDetail.error",
+        "text": "系统错误，请联系管理员"
+      },
+      {
+        "page": "(全页共用)",
+        "key": "common.error.system",
+        "text": "系统错误，请联系管理员"
+      }
+    ],
     "err_nonext": [
       {
         "page": "pages/apply-detail/index",
@@ -171,18 +183,6 @@
         "page": "subpkg/service/pages/consult/index",
         "key": "consult.error",
         "text": "操作失败"
-      }
-    ],
-    "err_internal": [
-      {
-        "page": "pages/apply-detail/index",
-        "key": "applyDetail.error",
-        "text": "系统错误，请联系管理员"
-      },
-      {
-        "page": "(全页共用)",
-        "key": "common.error.system",
-        "text": "系统错误，请联系管理员"
       }
     ],
     "auth_nofreq": [
