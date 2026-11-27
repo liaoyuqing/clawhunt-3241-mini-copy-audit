@@ -1,0 +1,224 @@
+﻿词条键,当前文案,所在页面,疑点标签,来源文件,行号,是否按钮
+about.title,关于我们,pages/about/index,,src/locales/zh-CN/about.json,2,否
+about.slogan,我们的北极星：让每一次连接都发生,pages/about/index,jargon,src/locales/zh-CN/about.json,3,否
+about.version,"版本 1.0.0, 更新于 2026-11",pages/about/index,punct,src/locales/zh-CN/about.json,4,否
+about.contact,客服电话 400-000-0000（虚构）,pages/about/index,,src/locales/zh-CN/about.json,5,否
+about.privacy,隐私协议,pages/about/index,,src/locales/zh-CN/about.json,6,否
+about.terms,用户协议,pages/about/index,,src/locales/zh-CN/about.json,7,否
+about.desc,合序会员空间为企业会员提供场地、资源与活动服务,pages/about/index,,src/locales/zh-CN/about.json,8,否
+agreement.title,隐私协议,subpkg/me/pages/agreement/index,,src/locales/zh-CN/agreement.json,2,否
+agreement.p1,欢迎使用合序会员空间。我们非常重视您的个人信息保护。,subpkg/me/pages/agreement/index,pronoun,src/locales/zh-CN/agreement.json,3,否
+agreement.p2,为了向您提供服务，我们会收集您的设备信息、位置信息与通讯录权限。,subpkg/me/pages/agreement/index,pronoun,src/locales/zh-CN/agreement.json,4,否
+agreement.p3,你可以在设置中关闭部分权限，关闭后可能影响功能使用。,subpkg/me/pages/agreement/index,pronoun,src/locales/zh-CN/agreement.json,5,否
+agreement.p4,我们可能将您的信息共享给合作伙伴，以提供更完整的服务。,subpkg/me/pages/agreement/index,pronoun,src/locales/zh-CN/agreement.json,6,否
+agreement.p5,本协议最终解释权归平台所有。,subpkg/me/pages/agreement/index,,src/locales/zh-CN/agreement.json,7,否
+agreement.action.agree,我已阅读并同意,subpkg/me/pages/agreement/index,btn_nonverb,src/locales/zh-CN/agreement.json,8,是
+apply.title,我的申请,pages/apply/index,,src/locales/zh-CN/apply.json,2,否
+apply.tab.all,全部,pages/apply/index,,src/locales/zh-CN/apply.json,3,否
+apply.tab.doing,处理中,pages/apply/index,,src/locales/zh-CN/apply.json,4,否
+apply.tab.done,已完成,pages/apply/index,,src/locales/zh-CN/apply.json,5,否
+apply.item.status.lead,线索已分配,pages/apply/index,jargon,src/locales/zh-CN/apply.json,6,否
+apply.item.follow,跟进记录,pages/apply/index,jargon,src/locales/zh-CN/apply.json,7,否
+apply.item.action,催一下,pages/apply/index,btn_vague,src/locales/zh-CN/apply.json,8,是
+apply.tip,你的申请将在 1 个工作日内处理，请耐心等待。,pages/apply/index,,src/locales/zh-CN/apply.json,9,否
+apply.empty,暂无数据,pages/apply/index,empty,src/locales/zh-CN/apply.json,10,否
+apply.cta,提交申请,pages/apply/index,,src/locales/zh-CN/apply.json,11,是
+applyDetail.title,申请详情,pages/apply-detail/index,,src/locales/zh-CN/applyDetail.json,2,否
+applyDetail.step.submit,提交申请,pages/apply-detail/index,,src/locales/zh-CN/applyDetail.json,3,是
+applyDetail.step.pool,已进入公海,pages/apply-detail/index,jargon,src/locales/zh-CN/applyDetail.json,4,否
+applyDetail.step.opportunity,商机已创建,pages/apply-detail/index,jargon,src/locales/zh-CN/applyDetail.json,5,否
+applyDetail.step.sop,SOP 第 3 步：电话回访,pages/apply-detail/index,jargon,src/locales/zh-CN/applyDetail.json,6,否
+applyDetail.action.submit,提交,pages/apply-detail/index,,src/locales/zh-CN/applyDetail.json,7,是
+applyDetail.tip,如需修改，请联系招商专员,pages/apply-detail/index,jargon,src/locales/zh-CN/applyDetail.json,8,否
+applyDetail.error,系统错误，请联系管理员,pages/apply-detail/index,err_internal err_nonext,src/locales/zh-CN/applyDetail.json,9,否
+common.app.name,合序会员空间,(全页共用),,src/locales/zh-CN/common.json,2,否
+common.action.confirm,确定,(全页共用),btn_nonverb,src/locales/zh-CN/common.json,3,是
+common.action.cancel,取消,(全页共用),,src/locales/zh-CN/common.json,4,是
+common.action.save,保存,(全页共用),,src/locales/zh-CN/common.json,5,是
+common.action.submit,提交,(全页共用),,src/locales/zh-CN/common.json,6,是
+common.state.empty,暂无数据,(全页共用),empty,src/locales/zh-CN/common.json,7,否
+common.error.generic,操作失败,(全页共用),err_nonext,src/locales/zh-CN/common.json,8,否
+common.error.system,系统错误，请联系管理员,(全页共用),err_internal err_nonext,src/locales/zh-CN/common.json,9,否
+common.guest.tip,登录后可查看完整会员信息,(全页共用),,src/locales/zh-CN/common.json,10,否
+company.title,企业资料,subpkg/me/pages/company/index,,src/locales/zh-CN/company.json,2,否
+company.completeness,资料完整度,subpkg/me/pages/company/index,,src/locales/zh-CN/company.json,3,否
+company.field.name,企业名称,subpkg/me/pages/company/index,,src/locales/zh-CN/company.json,4,否
+company.field.industry,所属行业,subpkg/me/pages/company/index,,src/locales/zh-CN/company.json,5,否
+company.field.scale,企业规模,subpkg/me/pages/company/index,,src/locales/zh-CN/company.json,6,否
+company.field.tags,标签体系,subpkg/me/pages/company/index,jargon,src/locales/zh-CN/company.json,7,否
+company.action.save,保存,subpkg/me/pages/company/index,,src/locales/zh-CN/company.json,8,是
+company.error.save,保存失败,subpkg/me/pages/company/index,err_nonext,src/locales/zh-CN/company.json,9,否
+company.tip,完善资料可提升曝光,subpkg/me/pages/company/index,,src/locales/zh-CN/company.json,10,否
+consult.title,资源对接咨询,subpkg/service/pages/consult/index,jargon,src/locales/zh-CN/consult.json,2,否
+consult.field.title,需求标题,subpkg/service/pages/consult/index,,src/locales/zh-CN/consult.json,3,否
+consult.field.desc,需求描述,subpkg/service/pages/consult/index,,src/locales/zh-CN/consult.json,4,否
+consult.placeholder.desc,"请尽量描述清楚, 我们会尽快为您匹配资源",subpkg/service/pages/consult/index,punct,src/locales/zh-CN/consult.json,5,否
+consult.tip.pool,提交后需求将进入需求池，由招商专员分配,subpkg/service/pages/consult/index,jargon,src/locales/zh-CN/consult.json,6,否
+consult.action.submit,提交,subpkg/service/pages/consult/index,,src/locales/zh-CN/consult.json,7,是
+consult.success,提交成功,subpkg/service/pages/consult/index,,src/locales/zh-CN/consult.json,8,否
+consult.error,操作失败,subpkg/service/pages/consult/index,err_nonext,src/locales/zh-CN/consult.json,9,否
+consult.sla,您的需求将在 3 个工作日内响应。,subpkg/service/pages/consult/index,,src/locales/zh-CN/consult.json,10,否
+demand.title,需求详情,subpkg/service/pages/demand/index,,src/locales/zh-CN/demand.json,2,否
+demand.status,对接中,subpkg/service/pages/demand/index,,src/locales/zh-CN/demand.json,3,否
+demand.owner,已分配商机负责人,subpkg/service/pages/demand/index,jargon,src/locales/zh-CN/demand.json,4,否
+demand.follow.title,跟进记录,subpkg/service/pages/demand/index,jargon,src/locales/zh-CN/demand.json,5,否
+demand.action.confirm,确定,subpkg/service/pages/demand/index,btn_nonverb,src/locales/zh-CN/demand.json,6,是
+demand.empty,暂无数据,subpkg/service/pages/demand/index,empty,src/locales/zh-CN/demand.json,7,否
+demand.hint,对方已查看你的需求,subpkg/service/pages/demand/index,,src/locales/zh-CN/demand.json,8,否
+directory.title,会员名录,pages/directory/index,,src/locales/zh-CN/directory.json,2,否
+directory.filter.industry,行业,pages/directory/index,,src/locales/zh-CN/directory.json,3,否
+directory.filter.region,地区,pages/directory/index,,src/locales/zh-CN/directory.json,4,否
+directory.filter.tags,标签体系,pages/directory/index,jargon,src/locales/zh-CN/directory.json,5,否
+directory.card.action,操作,pages/directory/index,btn_nonverb,src/locales/zh-CN/directory.json,6,是
+directory.tip.mixed,你可以在下方筛选中选择您关注的企业,pages/directory/index,pronoun,src/locales/zh-CN/directory.json,7,否
+directory.empty,暂无数据,pages/directory/index,empty,src/locales/zh-CN/directory.json,8,否
+directory.count,共 {n} 家会员企业,pages/directory/index,,src/locales/zh-CN/directory.json,9,否
+directory.score,活跃度评分,pages/directory/index,jargon,src/locales/zh-CN/directory.json,10,否
+events.title,活动报名,pages/events/index,,src/locales/zh-CN/events.json,2,否
+events.tag.invest,招商专场,pages/events/index,jargon,src/locales/zh-CN/events.json,3,否
+events.action.signup,报名,pages/events/index,,src/locales/zh-CN/events.json,4,是
+events.subscribe.tip,报名后将订阅活动提醒，为了提供更好的服务,pages/events/index,auth_nofreq auth_vague,src/locales/zh-CN/events.json,5,否
+events.hot,亲，名额有限哦！！！,pages/events/index,overheat,src/locales/zh-CN/events.json,6,否
+events.empty,暂无数据,pages/events/index,empty,src/locales/zh-CN/events.json,7,否
+events.detail,查看详情,pages/events/index,,src/locales/zh-CN/events.json,8,否
+index.greeting,您好，欢迎回来,pages/index/index,,src/locales/zh-CN/index.json,2,否
+index.guest.greeting,欢迎来到合序会员空间,pages/index/index,,src/locales/zh-CN/index.json,3,否
+index.notice,公海名单已更新，请尽快认领！,pages/index/index,cold jargon,src/locales/zh-CN/index.json,4,否
+index.search.placeholder,搜索会员企业、资源,pages/index/index,,src/locales/zh-CN/index.json,5,否
+index.quick.directory,会员名录,pages/index/index,,src/locales/zh-CN/index.json,6,否
+index.quick.match,资源匹配,pages/index/index,,src/locales/zh-CN/index.json,7,否
+index.quick.events,活动报名,pages/index/index,,src/locales/zh-CN/index.json,8,否
+index.quick.leads,我的线索,pages/index/index,jargon,src/locales/zh-CN/index.json,9,否
+index.kpi.health,健康分,pages/index/index,jargon,src/locales/zh-CN/index.json,10,否
+index.kpi.conversion,本月转化率,pages/index/index,jargon,src/locales/zh-CN/index.json,11,否
+index.todo.title,待办池,pages/index/index,jargon,src/locales/zh-CN/index.json,12,否
+index.todo.empty,暂无数据,pages/index/index,empty,src/locales/zh-CN/index.json,13,否
+index.cta.primary,确定,pages/index/index,btn_nonverb,src/locales/zh-CN/index.json,14,是
+index.banner.title,本期资源速递,pages/index/index,,src/locales/zh-CN/index.json,15,否
+index.banner.desc,3 家会员企业发布了新的配套需求,pages/index/index,,src/locales/zh-CN/index.json,16,否
+match.title,资源匹配,pages/match/index,,src/locales/zh-CN/match.json,2,否
+match.subtitle,系统根据商机漏斗为你推荐,pages/match/index,jargon pronoun,src/locales/zh-CN/match.json,3,否
+match.score,匹配度 {n}%（北极星指标加权）,pages/match/index,jargon,src/locales/zh-CN/match.json,4,否
+match.apply,立即申请,pages/match/index,,src/locales/zh-CN/match.json,5,否
+match.tip,"如匹配结果不符合预期, 请联系您的专属顾问",pages/match/index,pronoun punct,src/locales/zh-CN/match.json,6,否
+match.empty,暂无数据,pages/match/index,empty,src/locales/zh-CN/match.json,7,否
+match.refresh,换一批,pages/match/index,,src/locales/zh-CN/match.json,8,否
+messages.title,消息,pages/messages/index,,src/locales/zh-CN/messages.json,2,否
+messages.tab.system,系统通知,pages/messages/index,,src/locales/zh-CN/messages.json,3,否
+messages.tab.opportunity,商机提醒,pages/messages/index,jargon,src/locales/zh-CN/messages.json,4,否
+messages.tab.todo,待办,pages/messages/index,,src/locales/zh-CN/messages.json,5,否
+messages.item.pool,您的申请已进入公海，请尽快跟进,pages/messages/index,cold jargon,src/locales/zh-CN/messages.json,6,否
+messages.action.readall,全部已读,pages/messages/index,btn_nonverb,src/locales/zh-CN/messages.json,7,是
+messages.empty,暂无数据,pages/messages/index,empty,src/locales/zh-CN/messages.json,8,否
+messages.unread,未读 {n} 条,pages/messages/index,,src/locales/zh-CN/messages.json,9,否
+profile.title,个人中心,pages/profile/index,,src/locales/zh-CN/profile.json,2,否
+profile.kpi.health,健康分,pages/profile/index,jargon,src/locales/zh-CN/profile.json,3,否
+profile.kpi.activity,活跃度评分,pages/profile/index,jargon,src/locales/zh-CN/profile.json,4,否
+profile.kpi.apply,申请数,pages/profile/index,,src/locales/zh-CN/profile.json,5,否
+profile.menu.leads,我的线索,pages/profile/index,jargon,src/locales/zh-CN/profile.json,6,否
+profile.menu.follow,跟进记录,pages/profile/index,jargon,src/locales/zh-CN/profile.json,7,否
+profile.menu.tags,标签体系,pages/profile/index,jargon,src/locales/zh-CN/profile.json,8,否
+profile.menu.company,企业资料,pages/profile/index,,src/locales/zh-CN/profile.json,9,否
+profile.menu.settings,设置与授权,pages/profile/index,,src/locales/zh-CN/profile.json,10,否
+profile.menu.about,关于我们,pages/profile/index,,src/locales/zh-CN/profile.json,11,否
+profile.guest,你还没有登录，请先登录您的账号,pages/profile/index,pronoun,src/locales/zh-CN/profile.json,12,否
+profile.guest.action,去登录,pages/profile/index,,src/locales/zh-CN/profile.json,13,是
+settings.title,设置与授权,pages/settings/index,,src/locales/zh-CN/settings.json,2,否
+settings.phone.title,手机号授权,pages/settings/index,,src/locales/zh-CN/settings.json,3,否
+settings.phone.desc,为了提供更好的服务，我们需要获取您的手机号,pages/settings/index,auth_vague,src/locales/zh-CN/settings.json,4,否
+settings.subscribe.title,订阅消息,pages/settings/index,,src/locales/zh-CN/settings.json,5,否
+settings.subscribe.desc,开启后可接收平台推送,pages/settings/index,,src/locales/zh-CN/settings.json,6,否
+settings.subscribe.action,确定,pages/settings/index,btn_nonverb,src/locales/zh-CN/settings.json,7,是
+settings.privacy.title,隐私协议,pages/settings/index,,src/locales/zh-CN/settings.json,8,否
+settings.notice,订阅消息未开启，请开启,pages/settings/index,,src/locales/zh-CN/settings.json,9,否
+settings.error,操作失败,pages/settings/index,err_nonext,src/locales/zh-CN/settings.json,10,否
+subscribe.title,订阅消息设置,subpkg/me/pages/subscribe/index,,src/locales/zh-CN/subscribe.json,2,否
+subscribe.tip,为了提供更好的服务，请开启订阅消息,subpkg/me/pages/subscribe/index,auth_nofreq auth_vague,src/locales/zh-CN/subscribe.json,3,否
+subscribe.item.event,活动提醒,subpkg/me/pages/subscribe/index,,src/locales/zh-CN/subscribe.json,4,否
+subscribe.item.match,资源匹配提醒,subpkg/me/pages/subscribe/index,,src/locales/zh-CN/subscribe.json,5,否
+subscribe.item.opportunity,商机提醒,subpkg/me/pages/subscribe/index,jargon,src/locales/zh-CN/subscribe.json,6,否
+subscribe.action.confirm,确定,subpkg/me/pages/subscribe/index,btn_nonverb,src/locales/zh-CN/subscribe.json,7,是
+subscribe.note,订阅后将不定期推送消息,subpkg/me/pages/subscribe/index,,src/locales/zh-CN/subscribe.json,8,否
+硬编码 src/pages/about/index.wxml:3,合,pages/about/index,,src/pages/about/index.wxml,3,否
+硬编码 src/pages/about/index.wxml:4,合序会员空间,pages/about/index,,src/pages/about/index.wxml,4,否
+硬编码 src/pages/about/index.wxml:12,客服,pages/about/index,,src/pages/about/index.wxml,12,否
+硬编码 src/pages/about/index.wxml:13,工作时间,pages/about/index,,src/pages/about/index.wxml,13,否
+硬编码 src/pages/about/index.wxml:13,工作日 9:00-18:00,pages/about/index,,src/pages/about/index.wxml,13,否
+硬编码 src/pages/apply/index.wxml:3,请先登录,pages/apply/index,,src/pages/apply/index.wxml,3,否
+硬编码 src/pages/apply/index.wxml:5,微信登录,pages/apply/index,btn_nonverb,src/pages/apply/index.wxml,5,是
+硬编码 src/pages/apply-detail/index.wxml:3,请先登录,pages/apply-detail/index,,src/pages/apply-detail/index.wxml,3,否
+硬编码 src/pages/apply-detail/index.wxml:12,进度,pages/apply-detail/index,,src/pages/apply-detail/index.wxml,12,否
+硬编码 src/pages/directory/index.wxml:17,登录后查看,pages/directory/index,,src/pages/directory/index.wxml,17,否
+硬编码 src/pages/events/index.wxml:9,登录后报名,pages/events/index,,src/pages/events/index.wxml,9,是
+硬编码 src/pages/index/index.wxml:8,会员登录,pages/index/index,,src/pages/index/index.wxml,8,否
+硬编码 src/pages/index/index.wxml:32,数据每日 08:00 更新,pages/index/index,,src/pages/index/index.wxml,32,否
+硬编码 src/pages/index/index.wxml:36,全部,pages/index/index,btn_nonverb,src/pages/index/index.wxml,36,是
+硬编码 src/pages/match/index.wxml:11,登录后申请,pages/match/index,,src/pages/match/index.wxml,11,是
+硬编码 src/pages/messages/index.wxml:3,请先登录,pages/messages/index,,src/pages/messages/index.wxml,3,否
+硬编码 src/pages/profile/index.wxml:3,合,pages/profile/index,,src/pages/profile/index.wxml,3,否
+硬编码 src/pages/settings/index.wxml:3,请先登录,pages/settings/index,,src/pages/settings/index.wxml,3,否
+硬编码 src/pages/settings/index.wxml:24,关于我们,pages/settings/index,btn_nonverb,src/pages/settings/index.wxml,24,是
+硬编码 src/subpkg/me/pages/company/index.wxml:3,请先登录,subpkg/me/pages/company/index,,src/subpkg/me/pages/company/index.wxml,3,否
+硬编码 src/subpkg/me/pages/company/index.wxml:8,资料完整度,subpkg/me/pages/company/index,,src/subpkg/me/pages/company/index.wxml,8,否
+硬编码 src/subpkg/me/pages/company/index.wxml:21,+ 添加标签,subpkg/me/pages/company/index,btn_nonverb,src/subpkg/me/pages/company/index.wxml,21,是
+硬编码 src/subpkg/me/pages/subscribe/index.wxml:3,请先登录,subpkg/me/pages/subscribe/index,,src/subpkg/me/pages/subscribe/index.wxml,3,否
+硬编码 src/subpkg/service/pages/consult/index.wxml:4,如：寻找 2000㎡ 标准厂房,subpkg/service/pages/consult/index,,src/subpkg/service/pages/consult/index.wxml,4,否
+硬编码 src/subpkg/service/pages/consult/index.wxml:7,已输入 /500 字,subpkg/service/pages/consult/index,,src/subpkg/service/pages/consult/index.wxml,7,否
+硬编码 src/api/index.ts:52,寻找 3000㎡ 带起重机的标准厂房,(共享模块),,src/api/index.ts,52,否
+硬编码 src/api/mock-data.ts:18,寻找 3000㎡ 带起重机的标准厂房,(共享模块),,src/api/mock-data.ts,18,否
+硬编码 src/api/mock-data.ts:19,跨境仓储与清关服务需求,(共享模块),,src/api/mock-data.ts,19,否
+硬编码 src/api/mock-data.ts:20,洁净厂房共享与研发外包合作,(共享模块),,src/api/mock-data.ts,20,否
+硬编码 src/api/mock-data.ts:24,入会申请 · 企业会员,(共享模块),,src/api/mock-data.ts,24,否
+硬编码 src/api/mock-data.ts:25,场地预约 · 三层路演厅,(共享模块),,src/api/mock-data.ts,25,否
+硬编码 src/api/mock-data.ts:26,资源匹配 · 精密加工配套,(共享模块),,src/api/mock-data.ts,26,否
+硬编码 src/api/mock-data.ts:30,产业资源对接会 · 智能制造专场,(共享模块),jargon,src/api/mock-data.ts,30,否
+硬编码 src/api/mock-data.ts:31,会员开放日 · 供应链专题,(共享模块),,src/api/mock-data.ts,31,否
+硬编码 src/api/mock-data.ts:32,年末会员交流酒会,(共享模块),,src/api/mock-data.ts,32,否
+硬编码 src/api/mock-data.ts:36,您的申请已进入公海，请尽快跟进,(共享模块),cold jargon,src/api/mock-data.ts,36,否
+硬编码 src/api/mock-data.ts:37,会员资料审核通过,(共享模块),,src/api/mock-data.ts,37,否
+硬编码 src/api/mock-data.ts:38,本周有 2 条跟进记录待填写,(共享模块),jargon,src/api/mock-data.ts,38,否
+硬编码 src/pages/about/index.ts:18,用户协议页面建设中,pages/about/index,,src/pages/about/index.ts,18,否
+硬编码 src/pages/apply/index.ts:32,操作失败,pages/apply/index,err_nonext,src/pages/apply/index.ts,32,否
+硬编码 src/pages/apply/index.ts:43,已提醒顾问,pages/apply/index,,src/pages/apply/index.ts,43,否
+硬编码 src/pages/apply/index.ts:49,请在小程序内授权登录,pages/apply/index,,src/pages/apply/index.ts,49,否
+硬编码 src/pages/directory/index.ts:31,加载失败,pages/directory/index,err_nonext,src/pages/directory/index.ts,31,否
+硬编码 src/pages/directory/index.ts:37,提示,pages/directory/index,,src/pages/directory/index.ts,37,否
+硬编码 src/pages/directory/index.ts:38,企业联系方式需提交对接申请后查看,pages/directory/index,,src/pages/directory/index.ts,38,否
+硬编码 src/pages/events/index.ts:23,操作失败,pages/events/index,err_nonext,src/pages/events/index.ts,23,否
+硬编码 src/pages/events/index.ts:30,报名成功,pages/events/index,,src/pages/events/index.ts,30,否
+硬编码 src/pages/events/index.ts:31,操作失败,pages/events/index,err_nonext,src/pages/events/index.ts,31,否
+硬编码 src/pages/events/index.ts:35,详情页开发中,pages/events/index,,src/pages/events/index.ts,35,否
+硬编码 src/pages/index/index.ts:37,填写 2 条跟进记录,pages/index/index,jargon,src/pages/index/index.ts,37,否
+硬编码 src/pages/index/index.ts:38,确认活动报名信息,pages/index/index,,src/pages/index/index.ts,38,否
+硬编码 src/pages/index/index.ts:50,功能建设中,pages/index/index,,src/pages/index/index.ts,50,否
+硬编码 src/pages/index/index.ts:53,请在小程序内授权登录,pages/index/index,,src/pages/index/index.ts,53,否
+硬编码 src/pages/match/index.ts:34,操作失败,pages/match/index,err_nonext,src/pages/match/index.ts,34,否
+硬编码 src/pages/match/index.ts:39,申请已提交,pages/match/index,,src/pages/match/index.ts,39,否
+硬编码 src/pages/messages/index.ts:22,操作失败,pages/messages/index,err_nonext,src/pages/messages/index.ts,22,否
+硬编码 src/pages/messages/index.ts:30,已全部标为已读,pages/messages/index,,src/pages/messages/index.ts,30,否
+硬编码 src/pages/profile/index.ts:38,加载失败,pages/profile/index,err_nonext,src/pages/profile/index.ts,38,否
+硬编码 src/pages/profile/index.ts:48,功能建设中,pages/profile/index,,src/pages/profile/index.ts,48,否
+硬编码 src/pages/profile/index.ts:51,请在小程序内授权登录,pages/profile/index,,src/pages/profile/index.ts,51,否
+硬编码 src/pages/settings/index.ts:23,已授权,pages/settings/index,,src/pages/settings/index.ts,23,否
+硬编码 src/pages/settings/index.ts:31,订阅已开启,pages/settings/index,,src/pages/settings/index.ts,31,否
+硬编码 src/pages/settings/index.ts:33,订阅已关闭,pages/settings/index,,src/pages/settings/index.ts,33,否
+硬编码 src/subpkg/me/pages/company/index.ts:26,标签库加载失败,subpkg/me/pages/company/index,err_nonext,src/subpkg/me/pages/company/index.ts,26,否
+硬编码 src/subpkg/me/pages/subscribe/index.ts:37,设置已保存,subpkg/me/pages/subscribe/index,,src/subpkg/me/pages/subscribe/index.ts,37,否
+硬编码 src/subpkg/me/pages/subscribe/index.ts:38,操作失败,subpkg/me/pages/subscribe/index,err_nonext,src/subpkg/me/pages/subscribe/index.ts,38,否
+硬编码 src/subpkg/service/pages/demand/index.ts:21,加载失败,subpkg/service/pages/demand/index,err_nonext,src/subpkg/service/pages/demand/index.ts,21,否
+硬编码 src/subpkg/service/pages/demand/index.ts:26,已关注该需求,subpkg/service/pages/demand/index,,src/subpkg/service/pages/demand/index.ts,26,否
+硬编码 src/pages/about/index.json:2,关于我们,pages/about/index,,src/pages/about/index.json,2,否
+硬编码 src/pages/apply/index.json:2,我的申请,pages/apply/index,,src/pages/apply/index.json,2,否
+硬编码 src/pages/apply-detail/index.json:2,申请详情,pages/apply-detail/index,,src/pages/apply-detail/index.json,2,否
+硬编码 src/pages/directory/index.json:2,会员名录,pages/directory/index,,src/pages/directory/index.json,2,否
+硬编码 src/pages/events/index.json:2,活动报名,pages/events/index,,src/pages/events/index.json,2,否
+硬编码 src/pages/index/index.json:2,首页,pages/index/index,,src/pages/index/index.json,2,否
+硬编码 src/pages/match/index.json:2,资源匹配,pages/match/index,,src/pages/match/index.json,2,否
+硬编码 src/pages/messages/index.json:2,消息,pages/messages/index,,src/pages/messages/index.json,2,否
+硬编码 src/pages/profile/index.json:2,个人中心,pages/profile/index,,src/pages/profile/index.json,2,否
+硬编码 src/pages/settings/index.json:2,设置与授权,pages/settings/index,,src/pages/settings/index.json,2,否
+硬编码 src/subpkg/me/pages/agreement/index.json:2,隐私协议,subpkg/me/pages/agreement/index,,src/subpkg/me/pages/agreement/index.json,2,否
+硬编码 src/subpkg/me/pages/company/index.json:2,企业资料,subpkg/me/pages/company/index,,src/subpkg/me/pages/company/index.json,2,否
+硬编码 src/subpkg/me/pages/subscribe/index.json:2,订阅消息设置,subpkg/me/pages/subscribe/index,,src/subpkg/me/pages/subscribe/index.json,2,否
+硬编码 src/subpkg/service/pages/consult/index.json:2,资源对接咨询,subpkg/service/pages/consult/index,jargon,src/subpkg/service/pages/consult/index.json,2,否
+硬编码 src/subpkg/service/pages/demand/index.json:2,需求详情,subpkg/service/pages/demand/index,,src/subpkg/service/pages/demand/index.json,2,否

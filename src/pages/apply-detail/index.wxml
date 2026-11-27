@@ -1,0 +1,23 @@
+<view class="page">
+  <view wx:if="{{guest}}" class="card">
+    <view class="card-title">请先登录</view>
+    <view class="muted">{{tx.guestTip}}</view>
+  </view>
+  <block wx:else>
+  <view class="card">
+    <view class="card-title">{{item.title}}</view>
+    <view class="muted">{{item.date}} · {{item.owner}}</view>
+  </view>
+  <view class="card">
+    <view class="card-title">进度</view>
+    <view class="step" wx:for="{{steps}}" wx:key="*this">
+      <view class="dot"></view>
+      <view class="step-text">{{item}}</view>
+    </view>
+  </view>
+  <view class="card">
+    <view class="muted">{{tx.tip}}</view>
+  </view>
+  <view class="btn" bindtap="onSubmit">{{tx.submit}}</view>
+  </block>
+</view>

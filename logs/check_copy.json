@@ -1,0 +1,242 @@
+{
+  "counts": {
+    "jargon": 35,
+    "punct": 3,
+    "pronoun": 8,
+    "btn_nonverb": 12,
+    "btn_vague": 1,
+    "empty": 8,
+    "err_nonext": 16,
+    "err_internal": 2,
+    "auth_nofreq": 2,
+    "auth_vague": 3,
+    "overheat": 1,
+    "cold": 3
+  },
+  "examples": {
+    "jargon": [
+      {
+        "page": "pages/about/index",
+        "key": "about.slogan",
+        "text": "我们的北极星：让每一次连接都发生"
+      },
+      {
+        "page": "pages/apply/index",
+        "key": "apply.item.status.lead",
+        "text": "线索已分配"
+      },
+      {
+        "page": "pages/apply/index",
+        "key": "apply.item.follow",
+        "text": "跟进记录"
+      },
+      {
+        "page": "pages/apply-detail/index",
+        "key": "applyDetail.step.pool",
+        "text": "已进入公海"
+      },
+      {
+        "page": "pages/apply-detail/index",
+        "key": "applyDetail.step.opportunity",
+        "text": "商机已创建"
+      }
+    ],
+    "punct": [
+      {
+        "page": "pages/about/index",
+        "key": "about.version",
+        "text": "版本 1.0.0, 更新于 2026-11"
+      },
+      {
+        "page": "subpkg/service/pages/consult/index",
+        "key": "consult.placeholder.desc",
+        "text": "请尽量描述清楚, 我们会尽快为您匹配资源"
+      },
+      {
+        "page": "pages/match/index",
+        "key": "match.tip",
+        "text": "如匹配结果不符合预期, 请联系您的专属顾问"
+      }
+    ],
+    "pronoun": [
+      {
+        "page": "subpkg/me/pages/agreement/index",
+        "key": "agreement.p1",
+        "text": "欢迎使用合序会员空间。我们非常重视您的个人信息保护。"
+      },
+      {
+        "page": "subpkg/me/pages/agreement/index",
+        "key": "agreement.p2",
+        "text": "为了向您提供服务，我们会收集您的设备信息、位置信息与通讯录权限。"
+      },
+      {
+        "page": "subpkg/me/pages/agreement/index",
+        "key": "agreement.p3",
+        "text": "你可以在设置中关闭部分权限，关闭后可能影响功能使用。"
+      },
+      {
+        "page": "subpkg/me/pages/agreement/index",
+        "key": "agreement.p4",
+        "text": "我们可能将您的信息共享给合作伙伴，以提供更完整的服务。"
+      },
+      {
+        "page": "pages/directory/index",
+        "key": "directory.tip.mixed",
+        "text": "你可以在下方筛选中选择您关注的企业"
+      }
+    ],
+    "btn_nonverb": [
+      {
+        "page": "subpkg/me/pages/agreement/index",
+        "key": "agreement.action.agree",
+        "text": "我已阅读并同意"
+      },
+      {
+        "page": "(全页共用)",
+        "key": "common.action.confirm",
+        "text": "确定"
+      },
+      {
+        "page": "subpkg/service/pages/demand/index",
+        "key": "demand.action.confirm",
+        "text": "确定"
+      },
+      {
+        "page": "pages/directory/index",
+        "key": "directory.card.action",
+        "text": "操作"
+      },
+      {
+        "page": "pages/index/index",
+        "key": "index.cta.primary",
+        "text": "确定"
+      }
+    ],
+    "btn_vague": [
+      {
+        "page": "pages/apply/index",
+        "key": "apply.item.action",
+        "text": "催一下"
+      }
+    ],
+    "empty": [
+      {
+        "page": "pages/apply/index",
+        "key": "apply.empty",
+        "text": "暂无数据"
+      },
+      {
+        "page": "(全页共用)",
+        "key": "common.state.empty",
+        "text": "暂无数据"
+      },
+      {
+        "page": "subpkg/service/pages/demand/index",
+        "key": "demand.empty",
+        "text": "暂无数据"
+      },
+      {
+        "page": "pages/directory/index",
+        "key": "directory.empty",
+        "text": "暂无数据"
+      },
+      {
+        "page": "pages/events/index",
+        "key": "events.empty",
+        "text": "暂无数据"
+      }
+    ],
+    "err_nonext": [
+      {
+        "page": "pages/apply-detail/index",
+        "key": "applyDetail.error",
+        "text": "系统错误，请联系管理员"
+      },
+      {
+        "page": "(全页共用)",
+        "key": "common.error.generic",
+        "text": "操作失败"
+      },
+      {
+        "page": "(全页共用)",
+        "key": "common.error.system",
+        "text": "系统错误，请联系管理员"
+      },
+      {
+        "page": "subpkg/me/pages/company/index",
+        "key": "company.error.save",
+        "text": "保存失败"
+      },
+      {
+        "page": "subpkg/service/pages/consult/index",
+        "key": "consult.error",
+        "text": "操作失败"
+      }
+    ],
+    "err_internal": [
+      {
+        "page": "pages/apply-detail/index",
+        "key": "applyDetail.error",
+        "text": "系统错误，请联系管理员"
+      },
+      {
+        "page": "(全页共用)",
+        "key": "common.error.system",
+        "text": "系统错误，请联系管理员"
+      }
+    ],
+    "auth_nofreq": [
+      {
+        "page": "pages/events/index",
+        "key": "events.subscribe.tip",
+        "text": "报名后将订阅活动提醒，为了提供更好的服务"
+      },
+      {
+        "page": "subpkg/me/pages/subscribe/index",
+        "key": "subscribe.tip",
+        "text": "为了提供更好的服务，请开启订阅消息"
+      }
+    ],
+    "auth_vague": [
+      {
+        "page": "pages/events/index",
+        "key": "events.subscribe.tip",
+        "text": "报名后将订阅活动提醒，为了提供更好的服务"
+      },
+      {
+        "page": "pages/settings/index",
+        "key": "settings.phone.desc",
+        "text": "为了提供更好的服务，我们需要获取您的手机号"
+      },
+      {
+        "page": "subpkg/me/pages/subscribe/index",
+        "key": "subscribe.tip",
+        "text": "为了提供更好的服务，请开启订阅消息"
+      }
+    ],
+    "overheat": [
+      {
+        "page": "pages/events/index",
+        "key": "events.hot",
+        "text": "亲，名额有限哦！！！"
+      }
+    ],
+    "cold": [
+      {
+        "page": "pages/index/index",
+        "key": "index.notice",
+        "text": "公海名单已更新，请尽快认领！"
+      },
+      {
+        "page": "pages/messages/index",
+        "key": "messages.item.pool",
+        "text": "您的申请已进入公海，请尽快跟进"
+      },
+      {
+        "page": "(共享模块)",
+        "key": "硬编码 src/api/mock-data.ts:36",
+        "text": "您的申请已进入公海，请尽快跟进"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+.doc { line-height: 1.9; }
+.para { font-size: 26rpx; color: #3a3f47; margin-bottom: 18rpx; }

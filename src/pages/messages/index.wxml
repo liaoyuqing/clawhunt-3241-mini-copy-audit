@@ -1,0 +1,17 @@
+<view class="page">
+  <view wx:if="{{guest}}" class="card">
+    <view class="card-title">请先登录</view>
+    <view class="muted">{{tx.guestTip}}</view>
+  </view>
+  <block wx:else>
+  <view class="tabs">
+    <view class="tab {{tab === index ? 'on' : ''}}" wx:for="{{tabs}}" wx:key="*this" bindtap="onTab" data-i="{{index}}">{{item}}</view>
+  </view>
+  <view class="row head"><text class="muted">{{tx.unread}}</text><text class="link" bindtap="onReadAll">{{tx.readAll}}</text></view>
+  <view class="list-item" wx:for="{{list}}" wx:key="id">
+    <view class="row"><view class="title">{{item.title}}</view><text class="tag">{{item.category}}</text></view>
+    <view class="muted">{{item.time}}</view>
+  </view>
+  <view wx:if="{{list.length === 0}}" class="empty">{{tx.empty}}</view>
+  </block>
+</view>

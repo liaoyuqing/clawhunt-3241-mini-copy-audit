@@ -1,0 +1,27 @@
+﻿替换 index.notice                 公海名单已更新，请尽快认领！  ->  有 3 条新的匹配机会，去看看
+替换 index.kpi.health             健康分  ->  资料完整度
+替换 match.subtitle               系统根据商机漏斗为你推荐  ->  根据你的行业与需求为你推荐
+替换 index.todo.title             待办池  ->  待办事项
+替换 applyDetail.step.pool        已进入公海  ->  等待平台为你分配顾问
+替换 events.hot                   亲，名额有限哦！！！  ->  每场活动限 30 家企业，报满即止。
+替换 settings.phone.desc          为了提供更好的服务，我们需要获取您的手机号  ->  手机号仅用于接收活动与对接结果通知，可在设置中关闭。
+替换 common.state.empty           暂无数据  ->  还没有内容，去「资源匹配」看看适合你的需求
+
+| 规则 | 预演前 | 预演后 | 变化 |
+| --- | --- | --- | --- |
+| jargon | 35 | 30 | -5 |
+| btn_nonverb | 12 | 12 | +0 |
+| btn_vague | 1 | 1 | +0 |
+| pronoun | 8 | 8 | +0 |
+| punct | 3 | 3 | +0 |
+| overheat | 1 | 0 | -1 |
+| cold | 3 | 2 | -1 |
+| auth_vague | 3 | 2 | -1 |
+| auth_nofreq | 2 | 2 | +0 |
+| err_nonext | 16 | 16 | +0 |
+| err_internal | 2 | 2 | +0 |
+| empty | 8 | 7 | -1 |
+
+命中标签合计：94 -> 85（-9）
+带疑点标签的词条：85 -> 78
+预演断言通过：替换后同类命中数下降

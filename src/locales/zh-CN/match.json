@@ -1,0 +1,9 @@
+{
+  "match.title": "资源匹配",
+  "match.subtitle": "系统根据商机漏斗为你推荐",
+  "match.score": "匹配度 {n}%（北极星指标加权）",
+  "match.apply": "立即申请",
+  "match.tip": "如匹配结果不符合预期, 请联系您的专属顾问",
+  "match.empty": "暂无数据",
+  "match.refresh": "换一批"
+}

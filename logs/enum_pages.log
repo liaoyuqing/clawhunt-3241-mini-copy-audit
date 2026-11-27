@@ -1,0 +1,27 @@
+﻿app.json 页面总数 = 15
+主包页面 = 10
+分包数 = 2（service, me）
+分包页面 = 5
+pages.json 与 app.json 一致性 = 一致
+已走查 = 15 / 15，覆盖率 = 100.0%
+缺图 = 0 张
+
+| 页面 | 分包 | 游客可见 | 已走查 | 截图 |
+| --- | --- | --- | --- | --- |
+| pages/index/index | main | 否 | 是 | 游客:有, 登录:有 |
+| pages/directory/index | main | 是 | 是 | 游客:有, 登录:有 |
+| pages/match/index | main | 是 | 是 | 游客:有, 登录:有 |
+| pages/apply/index | main | 否 | 是 | 游客:有, 登录:有 |
+| pages/apply-detail/index | main | 否 | 是 | 游客:有, 登录:有 |
+| pages/events/index | main | 是 | 是 | 游客:有, 登录:有 |
+| pages/messages/index | main | 否 | 是 | 游客:有, 登录:有 |
+| pages/profile/index | main | 否 | 是 | 游客:有, 登录:有 |
+| pages/settings/index | main | 否 | 是 | 游客:有, 登录:有 |
+| pages/about/index | main | 是 | 是 | 游客:有, 登录:有 |
+| subpkg/service/pages/consult/index | service | 否 | 是 | 游客:有, 登录:有 |
+| subpkg/service/pages/demand/index | service | 否 | 是 | 游客:有, 登录:有 |
+| subpkg/me/pages/company/index | me | 否 | 是 | 游客:有, 登录:有 |
+| subpkg/me/pages/subscribe/index | me | 否 | 是 | 游客:有, 登录:有 |
+| subpkg/me/pages/agreement/index | me | 是 | 是 | 游客:有, 登录:有 |
+
+写出 E:\AI接单\Clawhunt-5\delivery\work\3241\repo\inventory\pages.csv

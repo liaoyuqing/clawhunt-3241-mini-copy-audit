@@ -1,0 +1,8 @@
+.head { display: flex; align-items: center; }
+.avatar { width: 96rpx; height: 96rpx; border-radius: 50%; background: #2b6b5f; color: #fff; text-align: center; line-height: 96rpx; font-size: 36rpx; margin-right: 20rpx; }
+.name { font-size: 32rpx; font-weight: 600; }
+.stats { display: flex; justify-content: space-around; text-align: center; }
+.num { font-size: 36rpx; font-weight: 600; color: #2b6b5f; }
+.menu-item { display: flex; justify-content: space-between; padding: 26rpx 0; border-bottom: 1rpx solid #f0f1f2; font-size: 28rpx; }
+.arrow { color: #b9bec6; }
+.link { color: #2b6b5f; font-size: 26rpx; margin-top: 8rpx; }

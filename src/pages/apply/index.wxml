@@ -1,0 +1,21 @@
+<view class="page">
+  <view wx:if="{{guest}}" class="card">
+    <view class="card-title">请先登录</view>
+    <view class="muted">{{tx.guestTip}}</view>
+    <view class="btn" style="margin-top:24rpx" bindtap="onLogin">微信登录</view>
+  </view>
+  <block wx:else>
+  <view class="tabs">
+    <view class="tab {{tab === index ? 'on' : ''}}" wx:for="{{tabs}}" wx:key="*this" bindtap="onTab" data-i="{{index}}">{{item}}</view>
+  </view>
+  <view class="list-item" wx:for="{{list}}" wx:key="id" bindtap="onDetail" data-id="{{item.id}}">
+    <view class="row"><view class="title">{{item.title}}</view><view class="status">{{item.status}}</view></view>
+    <view class="muted">{{item.date}} · {{item.owner}}</view>
+    <view class="divider"></view>
+    <view class="row"><view class="muted">{{tx.follow}}</view><view class="link" catchtap="onNudge">{{tx.action}}</view></view>
+  </view>
+  <view wx:if="{{list.length === 0}}" class="empty">{{tx.empty}}</view>
+  <view class="muted tip">{{tx.tip}}</view>
+  <view class="btn" bindtap="onNew">{{tx.cta}}</view>
+  </block>
+</view>

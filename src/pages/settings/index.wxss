@@ -1,0 +1,2 @@
+.menu-item { display: flex; justify-content: space-between; padding: 24rpx 0; font-size: 28rpx; border-bottom: 1rpx solid #f0f1f2; }
+.arrow { color: #b9bec6; }

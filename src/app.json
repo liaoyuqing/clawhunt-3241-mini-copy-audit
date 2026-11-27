@@ -1,0 +1,67 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/directory/index",
+    "pages/match/index",
+    "pages/apply/index",
+    "pages/apply-detail/index",
+    "pages/events/index",
+    "pages/messages/index",
+    "pages/profile/index",
+    "pages/settings/index",
+    "pages/about/index"
+  ],
+  "subPackages": [
+    {
+      "root": "subpkg/service",
+      "name": "service",
+      "pages": [
+        "pages/consult/index",
+        "pages/demand/index"
+      ]
+    },
+    {
+      "root": "subpkg/me",
+      "name": "me",
+      "pages": [
+        "pages/company/index",
+        "pages/subscribe/index",
+        "pages/agreement/index"
+      ]
+    }
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTitleText": "合序会员空间",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f5f6f7"
+  },
+  "tabBar": {
+    "color": "#8a8f99",
+    "selectedColor": "#2b6b5f",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/directory/index",
+        "text": "名录"
+      },
+      {
+        "pagePath": "pages/messages/index",
+        "text": "消息"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

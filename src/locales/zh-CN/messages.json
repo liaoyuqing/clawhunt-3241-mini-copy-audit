@@ -1,0 +1,10 @@
+{
+  "messages.title": "消息",
+  "messages.tab.system": "系统通知",
+  "messages.tab.opportunity": "商机提醒",
+  "messages.tab.todo": "待办",
+  "messages.item.pool": "您的申请已进入公海，请尽快跟进",
+  "messages.action.readall": "全部已读",
+  "messages.empty": "暂无数据",
+  "messages.unread": "未读 {n} 条"
+}

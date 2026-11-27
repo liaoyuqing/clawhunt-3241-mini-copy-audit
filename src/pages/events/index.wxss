@@ -1,0 +1,4 @@
+.title { font-size: 30rpx; font-weight: 600; margin-bottom: 8rpx; flex: 1; }
+.btn-sm { background: #2b6b5f; color: #fff; padding: 10rpx 28rpx; border-radius: 30rpx; font-size: 24rpx; }
+.sub-tip { margin-top: 24rpx; text-align: center; }
+.link { color: #2b6b5f; }

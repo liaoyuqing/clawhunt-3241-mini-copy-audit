@@ -1,0 +1,4 @@
+.sub { margin-bottom: 20rpx; }
+.title { font-size: 30rpx; font-weight: 600; margin-bottom: 8rpx; }
+.btn-sm { background: #2b6b5f; color: #fff; padding: 10rpx 28rpx; border-radius: 30rpx; font-size: 24rpx; }
+.tip { text-align: center; margin-top: 20rpx; }

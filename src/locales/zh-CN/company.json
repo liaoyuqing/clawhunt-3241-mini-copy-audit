@@ -1,0 +1,11 @@
+{
+  "company.title": "企业资料",
+  "company.completeness": "资料完整度",
+  "company.field.name": "企业名称",
+  "company.field.industry": "所属行业",
+  "company.field.scale": "企业规模",
+  "company.field.tags": "标签体系",
+  "company.action.save": "保存",
+  "company.error.save": "保存失败",
+  "company.tip": "完善资料可提升曝光"
+}

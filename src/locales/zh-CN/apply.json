@@ -1,0 +1,12 @@
+{
+  "apply.title": "我的申请",
+  "apply.tab.all": "全部",
+  "apply.tab.doing": "处理中",
+  "apply.tab.done": "已完成",
+  "apply.item.status.lead": "线索已分配",
+  "apply.item.follow": "跟进记录",
+  "apply.item.action": "催一下",
+  "apply.tip": "你的申请将在 1 个工作日内处理，请耐心等待。",
+  "apply.empty": "暂无数据",
+  "apply.cta": "提交申请"
+}

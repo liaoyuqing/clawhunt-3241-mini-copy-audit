@@ -1,0 +1,24 @@
+﻿| 规则 | 说明 | 分类 | 优先级 | 命中条数 |
+| --- | --- | --- | --- | --- |
+| jargon | 内部术语外露 | 内部术语 | P1 | 35 |
+| btn_nonverb | 按钮非动词开头 | 按钮动词 | P1 | 12 |
+| btn_vague | 按钮口语化/动词与结果不符 | 按钮动词 | P2 | 1 |
+| pronoun | 「您」「你」混用 | 语气一致性 | P2 | 8 |
+| punct | 中英文标点混用 | 标点与符号 | P2 | 3 |
+| overheat | 语气过热（感叹号/亲/哦） | 语气 | P1 | 1 |
+| cold | 语气过冷（纯命令式） | 语气 | P1 | 3 |
+| auth_vague | 授权说明空泛（未写用途与范围） | 授权与订阅 | P1 | 3 |
+| auth_nofreq | 订阅说明未写频率与内容 | 授权与订阅 | P1 | 2 |
+| err_nonext | 错误提示无原因无下一步 | 错误与空态 | P1 | 16 |
+| err_internal | 错误提示指向内部角色 | 错误与空态 | P2 | 2 |
+| empty | 空态只有「暂无数据」 | 错误与空态 | P1 | 8 |
+
+词条总数 = 223，带疑点标签 = 85，命中标签合计 = 94
+硬编码条目 = 83，其中带疑点 = 19
+同一句问题文案在多处重复 = 13 组，涉及行 = 45
+  操作失败 x9  (全页共用), pages/apply/index, pages/events/index, pages/match/index, pages/messages/index, pages/settings/index, subpkg/me/pages/subscribe/index, subpkg/service/pages/consult/index
+  暂无数据 x8  (全页共用), pages/apply/index, pages/directory/index, pages/events/index, pages/index/index, pages/match/index, pages/messages/index, subpkg/service/pages/demand/index
+  确定 x5  (全页共用), pages/index/index, pages/settings/index, subpkg/me/pages/subscribe/index, subpkg/service/pages/demand/index
+  跟进记录 x3  pages/apply/index, pages/profile/index, subpkg/service/pages/demand/index
+  标签体系 x3  pages/directory/index, pages/profile/index, subpkg/me/pages/company/index
+写出 E:\AI接单\Clawhunt-5\delivery\work\3241\repo\logs\check_copy.json

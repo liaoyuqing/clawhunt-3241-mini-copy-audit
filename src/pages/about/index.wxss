@@ -1,0 +1,4 @@
+.center { text-align: center; padding: 48rpx 28rpx; }
+.logo { width: 112rpx; height: 112rpx; border-radius: 28rpx; background: #2b6b5f; color: #fff; line-height: 112rpx; font-size: 44rpx; margin: 0 auto 16rpx; }
+.menu-item { display: flex; justify-content: space-between; padding: 24rpx 0; font-size: 28rpx; border-bottom: 1rpx solid #f0f1f2; }
+.arrow { color: #b9bec6; }

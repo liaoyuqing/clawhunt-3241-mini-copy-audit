@@ -1,0 +1,79 @@
+{
+  "comment": "页面清单（uni-app 风格的声明式清单）。app.json 是构建真源，本文件随两者一致性由 scripts/enum_pages.py 校验。",
+  "pages": [
+    {
+      "path": "pages/index/index",
+      "name": "首页"
+    },
+    {
+      "path": "pages/directory/index",
+      "name": "会员名录"
+    },
+    {
+      "path": "pages/match/index",
+      "name": "资源匹配"
+    },
+    {
+      "path": "pages/apply/index",
+      "name": "我的申请"
+    },
+    {
+      "path": "pages/apply-detail/index",
+      "name": "申请详情"
+    },
+    {
+      "path": "pages/events/index",
+      "name": "活动报名"
+    },
+    {
+      "path": "pages/messages/index",
+      "name": "消息"
+    },
+    {
+      "path": "pages/profile/index",
+      "name": "个人中心"
+    },
+    {
+      "path": "pages/settings/index",
+      "name": "设置与授权"
+    },
+    {
+      "path": "pages/about/index",
+      "name": "关于我们"
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "subpkg/service",
+      "name": "service",
+      "pages": [
+        {
+          "path": "subpkg/service/pages/consult/index",
+          "name": "资源对接咨询"
+        },
+        {
+          "path": "subpkg/service/pages/demand/index",
+          "name": "需求详情"
+        }
+      ]
+    },
+    {
+      "root": "subpkg/me",
+      "name": "me",
+      "pages": [
+        {
+          "path": "subpkg/me/pages/company/index",
+          "name": "企业资料"
+        },
+        {
+          "path": "subpkg/me/pages/subscribe/index",
+          "name": "订阅消息设置"
+        },
+        {
+          "path": "subpkg/me/pages/agreement/index",
+          "name": "隐私协议"
+        }
+      ]
+    }
+  ]
+}

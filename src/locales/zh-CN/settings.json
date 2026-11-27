@@ -1,0 +1,11 @@
+{
+  "settings.title": "设置与授权",
+  "settings.phone.title": "手机号授权",
+  "settings.phone.desc": "为了提供更好的服务，我们需要获取您的手机号",
+  "settings.subscribe.title": "订阅消息",
+  "settings.subscribe.desc": "开启后可接收平台推送",
+  "settings.subscribe.action": "确定",
+  "settings.privacy.title": "隐私协议",
+  "settings.notice": "订阅消息未开启，请开启",
+  "settings.error": "操作失败"
+}

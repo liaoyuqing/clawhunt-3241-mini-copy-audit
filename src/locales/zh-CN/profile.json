@@ -1,0 +1,14 @@
+{
+  "profile.title": "个人中心",
+  "profile.kpi.health": "健康分",
+  "profile.kpi.activity": "活跃度评分",
+  "profile.kpi.apply": "申请数",
+  "profile.menu.leads": "我的线索",
+  "profile.menu.follow": "跟进记录",
+  "profile.menu.tags": "标签体系",
+  "profile.menu.company": "企业资料",
+  "profile.menu.settings": "设置与授权",
+  "profile.menu.about": "关于我们",
+  "profile.guest": "你还没有登录，请先登录您的账号",
+  "profile.guest.action": "去登录"
+}

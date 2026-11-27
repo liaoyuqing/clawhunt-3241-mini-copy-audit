@@ -1,0 +1,9 @@
+{
+  "subscribe.title": "订阅消息设置",
+  "subscribe.tip": "为了提供更好的服务，请开启订阅消息",
+  "subscribe.item.event": "活动提醒",
+  "subscribe.item.match": "资源匹配提醒",
+  "subscribe.item.opportunity": "商机提醒",
+  "subscribe.action.confirm": "确定",
+  "subscribe.note": "订阅后将不定期推送消息"
+}

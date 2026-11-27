@@ -1,0 +1,23 @@
+<view class="page">
+  <view class="card head">
+    <view class="avatar">合</view>
+    <view class="who" wx:if="{{!guest}}">
+      <view class="name">{{user.name}}</view>
+      <view class="muted">{{user.company}}</view>
+    </view>
+    <view class="who" wx:else>
+      <view class="name">{{tx.guest}}</view>
+      <view class="link" bindtap="onLogin">{{tx.guestAction}}</view>
+    </view>
+  </view>
+
+  <view class="card stats" wx:if="{{!guest}}">
+    <view class="stat"><view class="num">{{stats.health}}</view><view class="muted">{{tx.health}}</view></view>
+    <view class="stat"><view class="num">{{stats.activity}}</view><view class="muted">{{tx.activity}}</view></view>
+    <view class="stat"><view class="num">{{stats.applies}}</view><view class="muted">{{tx.applies}}</view></view>
+  </view>
+
+  <view class="card menu">
+    <view class="menu-item" wx:for="{{menu}}" wx:key="key" bindtap="onMenu" data-key="{{item.key}}">{{item.label}}<text class="arrow">›</text></view>
+  </view>
+</view>

@@ -1,0 +1,760 @@
+﻿[
+ {
+  "text": "操作失败",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 9,
+  "keys": [
+   "common.error.generic",
+   "consult.error",
+   "settings.error",
+   "硬编码 src/pages/apply/index.ts:32",
+   "硬编码 src/pages/events/index.ts:23",
+   "硬编码 src/pages/events/index.ts:31",
+   "硬编码 src/pages/match/index.ts:34",
+   "硬编码 src/pages/messages/index.ts:22",
+   "硬编码 src/subpkg/me/pages/subscribe/index.ts:38"
+  ],
+  "pages": [
+   "(全页共用)",
+   "pages/apply/index",
+   "pages/events/index",
+   "pages/match/index",
+   "pages/messages/index",
+   "pages/settings/index",
+   "subpkg/me/pages/subscribe/index",
+   "subpkg/service/pages/consult/index"
+  ]
+ },
+ {
+  "text": "暂无数据",
+  "tags": [
+   "empty"
+  ],
+  "n": 8,
+  "keys": [
+   "apply.empty",
+   "common.state.empty",
+   "demand.empty",
+   "directory.empty",
+   "events.empty",
+   "index.todo.empty",
+   "match.empty",
+   "messages.empty"
+  ],
+  "pages": [
+   "(全页共用)",
+   "pages/apply/index",
+   "pages/directory/index",
+   "pages/events/index",
+   "pages/index/index",
+   "pages/match/index",
+   "pages/messages/index",
+   "subpkg/service/pages/demand/index"
+  ]
+ },
+ {
+  "text": "确定",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 5,
+  "keys": [
+   "common.action.confirm",
+   "demand.action.confirm",
+   "index.cta.primary",
+   "settings.subscribe.action",
+   "subscribe.action.confirm"
+  ],
+  "pages": [
+   "(全页共用)",
+   "pages/index/index",
+   "pages/settings/index",
+   "subpkg/me/pages/subscribe/index",
+   "subpkg/service/pages/demand/index"
+  ]
+ },
+ {
+  "text": "跟进记录",
+  "tags": [
+   "jargon"
+  ],
+  "n": 3,
+  "keys": [
+   "apply.item.follow",
+   "demand.follow.title",
+   "profile.menu.follow"
+  ],
+  "pages": [
+   "pages/apply/index",
+   "pages/profile/index",
+   "subpkg/service/pages/demand/index"
+  ]
+ },
+ {
+  "text": "标签体系",
+  "tags": [
+   "jargon"
+  ],
+  "n": 3,
+  "keys": [
+   "company.field.tags",
+   "directory.filter.tags",
+   "profile.menu.tags"
+  ],
+  "pages": [
+   "pages/directory/index",
+   "pages/profile/index",
+   "subpkg/me/pages/company/index"
+  ]
+ },
+ {
+  "text": "加载失败",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 3,
+  "keys": [
+   "硬编码 src/pages/directory/index.ts:31",
+   "硬编码 src/pages/profile/index.ts:38",
+   "硬编码 src/subpkg/service/pages/demand/index.ts:21"
+  ],
+  "pages": [
+   "pages/directory/index",
+   "pages/profile/index",
+   "subpkg/service/pages/demand/index"
+  ]
+ },
+ {
+  "text": "系统错误，请联系管理员",
+  "tags": [
+   "err_internal",
+   "err_nonext"
+  ],
+  "n": 2,
+  "keys": [
+   "applyDetail.error",
+   "common.error.system"
+  ],
+  "pages": [
+   "(全页共用)",
+   "pages/apply-detail/index"
+  ]
+ },
+ {
+  "text": "资源对接咨询",
+  "tags": [
+   "jargon"
+  ],
+  "n": 2,
+  "keys": [
+   "consult.title",
+   "硬编码 src/subpkg/service/pages/consult/index.json:2"
+  ],
+  "pages": [
+   "subpkg/service/pages/consult/index"
+  ]
+ },
+ {
+  "text": "活跃度评分",
+  "tags": [
+   "jargon"
+  ],
+  "n": 2,
+  "keys": [
+   "directory.score",
+   "profile.kpi.activity"
+  ],
+  "pages": [
+   "pages/directory/index",
+   "pages/profile/index"
+  ]
+ },
+ {
+  "text": "我的线索",
+  "tags": [
+   "jargon"
+  ],
+  "n": 2,
+  "keys": [
+   "index.quick.leads",
+   "profile.menu.leads"
+  ],
+  "pages": [
+   "pages/index/index",
+   "pages/profile/index"
+  ]
+ },
+ {
+  "text": "健康分",
+  "tags": [
+   "jargon"
+  ],
+  "n": 2,
+  "keys": [
+   "index.kpi.health",
+   "profile.kpi.health"
+  ],
+  "pages": [
+   "pages/index/index",
+   "pages/profile/index"
+  ]
+ },
+ {
+  "text": "商机提醒",
+  "tags": [
+   "jargon"
+  ],
+  "n": 2,
+  "keys": [
+   "messages.tab.opportunity",
+   "subscribe.item.opportunity"
+  ],
+  "pages": [
+   "pages/messages/index",
+   "subpkg/me/pages/subscribe/index"
+  ]
+ },
+ {
+  "text": "您的申请已进入公海，请尽快跟进",
+  "tags": [
+   "cold",
+   "jargon"
+  ],
+  "n": 2,
+  "keys": [
+   "messages.item.pool",
+   "硬编码 src/api/mock-data.ts:36"
+  ],
+  "pages": [
+   "(共享模块)",
+   "pages/messages/index"
+  ]
+ },
+ {
+  "text": "我们的北极星：让每一次连接都发生",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "about.slogan"
+  ],
+  "pages": [
+   "pages/about/index"
+  ]
+ },
+ {
+  "text": "版本 1.0.0, 更新于 2026-11",
+  "tags": [
+   "punct"
+  ],
+  "n": 1,
+  "keys": [
+   "about.version"
+  ],
+  "pages": [
+   "pages/about/index"
+  ]
+ },
+ {
+  "text": "欢迎使用合序会员空间。我们非常重视您的个人信息保护。",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1,
+  "keys": [
+   "agreement.p1"
+  ],
+  "pages": [
+   "subpkg/me/pages/agreement/index"
+  ]
+ },
+ {
+  "text": "为了向您提供服务，我们会收集您的设备信息、位置信息与通讯录权限。",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1,
+  "keys": [
+   "agreement.p2"
+  ],
+  "pages": [
+   "subpkg/me/pages/agreement/index"
+  ]
+ },
+ {
+  "text": "你可以在设置中关闭部分权限，关闭后可能影响功能使用。",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1,
+  "keys": [
+   "agreement.p3"
+  ],
+  "pages": [
+   "subpkg/me/pages/agreement/index"
+  ]
+ },
+ {
+  "text": "我们可能将您的信息共享给合作伙伴，以提供更完整的服务。",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1,
+  "keys": [
+   "agreement.p4"
+  ],
+  "pages": [
+   "subpkg/me/pages/agreement/index"
+  ]
+ },
+ {
+  "text": "我已阅读并同意",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1,
+  "keys": [
+   "agreement.action.agree"
+  ],
+  "pages": [
+   "subpkg/me/pages/agreement/index"
+  ]
+ },
+ {
+  "text": "线索已分配",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "apply.item.status.lead"
+  ],
+  "pages": [
+   "pages/apply/index"
+  ]
+ },
+ {
+  "text": "催一下",
+  "tags": [
+   "btn_vague"
+  ],
+  "n": 1,
+  "keys": [
+   "apply.item.action"
+  ],
+  "pages": [
+   "pages/apply/index"
+  ]
+ },
+ {
+  "text": "已进入公海",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "applyDetail.step.pool"
+  ],
+  "pages": [
+   "pages/apply-detail/index"
+  ]
+ },
+ {
+  "text": "商机已创建",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "applyDetail.step.opportunity"
+  ],
+  "pages": [
+   "pages/apply-detail/index"
+  ]
+ },
+ {
+  "text": "SOP 第 3 步：电话回访",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "applyDetail.step.sop"
+  ],
+  "pages": [
+   "pages/apply-detail/index"
+  ]
+ },
+ {
+  "text": "如需修改，请联系招商专员",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "applyDetail.tip"
+  ],
+  "pages": [
+   "pages/apply-detail/index"
+  ]
+ },
+ {
+  "text": "保存失败",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1,
+  "keys": [
+   "company.error.save"
+  ],
+  "pages": [
+   "subpkg/me/pages/company/index"
+  ]
+ },
+ {
+  "text": "请尽量描述清楚, 我们会尽快为您匹配资源",
+  "tags": [
+   "punct"
+  ],
+  "n": 1,
+  "keys": [
+   "consult.placeholder.desc"
+  ],
+  "pages": [
+   "subpkg/service/pages/consult/index"
+  ]
+ },
+ {
+  "text": "提交后需求将进入需求池，由招商专员分配",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "consult.tip.pool"
+  ],
+  "pages": [
+   "subpkg/service/pages/consult/index"
+  ]
+ },
+ {
+  "text": "已分配商机负责人",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "demand.owner"
+  ],
+  "pages": [
+   "subpkg/service/pages/demand/index"
+  ]
+ },
+ {
+  "text": "操作",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1,
+  "keys": [
+   "directory.card.action"
+  ],
+  "pages": [
+   "pages/directory/index"
+  ]
+ },
+ {
+  "text": "你可以在下方筛选中选择您关注的企业",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1,
+  "keys": [
+   "directory.tip.mixed"
+  ],
+  "pages": [
+   "pages/directory/index"
+  ]
+ },
+ {
+  "text": "招商专场",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "events.tag.invest"
+  ],
+  "pages": [
+   "pages/events/index"
+  ]
+ },
+ {
+  "text": "报名后将订阅活动提醒，为了提供更好的服务",
+  "tags": [
+   "auth_nofreq",
+   "auth_vague"
+  ],
+  "n": 1,
+  "keys": [
+   "events.subscribe.tip"
+  ],
+  "pages": [
+   "pages/events/index"
+  ]
+ },
+ {
+  "text": "亲，名额有限哦！！！",
+  "tags": [
+   "overheat"
+  ],
+  "n": 1,
+  "keys": [
+   "events.hot"
+  ],
+  "pages": [
+   "pages/events/index"
+  ]
+ },
+ {
+  "text": "公海名单已更新，请尽快认领！",
+  "tags": [
+   "cold",
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "index.notice"
+  ],
+  "pages": [
+   "pages/index/index"
+  ]
+ },
+ {
+  "text": "本月转化率",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "index.kpi.conversion"
+  ],
+  "pages": [
+   "pages/index/index"
+  ]
+ },
+ {
+  "text": "待办池",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "index.todo.title"
+  ],
+  "pages": [
+   "pages/index/index"
+  ]
+ },
+ {
+  "text": "系统根据商机漏斗为你推荐",
+  "tags": [
+   "jargon",
+   "pronoun"
+  ],
+  "n": 1,
+  "keys": [
+   "match.subtitle"
+  ],
+  "pages": [
+   "pages/match/index"
+  ]
+ },
+ {
+  "text": "匹配度 {n}%（北极星指标加权）",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "match.score"
+  ],
+  "pages": [
+   "pages/match/index"
+  ]
+ },
+ {
+  "text": "如匹配结果不符合预期, 请联系您的专属顾问",
+  "tags": [
+   "pronoun",
+   "punct"
+  ],
+  "n": 1,
+  "keys": [
+   "match.tip"
+  ],
+  "pages": [
+   "pages/match/index"
+  ]
+ },
+ {
+  "text": "全部已读",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1,
+  "keys": [
+   "messages.action.readall"
+  ],
+  "pages": [
+   "pages/messages/index"
+  ]
+ },
+ {
+  "text": "你还没有登录，请先登录您的账号",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1,
+  "keys": [
+   "profile.guest"
+  ],
+  "pages": [
+   "pages/profile/index"
+  ]
+ },
+ {
+  "text": "为了提供更好的服务，我们需要获取您的手机号",
+  "tags": [
+   "auth_vague"
+  ],
+  "n": 1,
+  "keys": [
+   "settings.phone.desc"
+  ],
+  "pages": [
+   "pages/settings/index"
+  ]
+ },
+ {
+  "text": "为了提供更好的服务，请开启订阅消息",
+  "tags": [
+   "auth_nofreq",
+   "auth_vague"
+  ],
+  "n": 1,
+  "keys": [
+   "subscribe.tip"
+  ],
+  "pages": [
+   "subpkg/me/pages/subscribe/index"
+  ]
+ },
+ {
+  "text": "微信登录",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/pages/apply/index.wxml:5"
+  ],
+  "pages": [
+   "pages/apply/index"
+  ]
+ },
+ {
+  "text": "全部",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/pages/index/index.wxml:36"
+  ],
+  "pages": [
+   "pages/index/index"
+  ]
+ },
+ {
+  "text": "关于我们",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/pages/settings/index.wxml:24"
+  ],
+  "pages": [
+   "pages/settings/index"
+  ]
+ },
+ {
+  "text": "+ 添加标签",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/subpkg/me/pages/company/index.wxml:21"
+  ],
+  "pages": [
+   "subpkg/me/pages/company/index"
+  ]
+ },
+ {
+  "text": "产业资源对接会 · 智能制造专场",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/api/mock-data.ts:30"
+  ],
+  "pages": [
+   "(共享模块)"
+  ]
+ },
+ {
+  "text": "本周有 2 条跟进记录待填写",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/api/mock-data.ts:38"
+  ],
+  "pages": [
+   "(共享模块)"
+  ]
+ },
+ {
+  "text": "填写 2 条跟进记录",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/pages/index/index.ts:37"
+  ],
+  "pages": [
+   "pages/index/index"
+  ]
+ },
+ {
+  "text": "标签库加载失败",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1,
+  "keys": [
+   "硬编码 src/subpkg/me/pages/company/index.ts:26"
+  ],
+  "pages": [
+   "subpkg/me/pages/company/index"
+  ]
+ }
+]

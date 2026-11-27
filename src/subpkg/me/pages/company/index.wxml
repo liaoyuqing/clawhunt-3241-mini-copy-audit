@@ -1,0 +1,25 @@
+<view class="page">
+  <view wx:if="{{guest}}" class="card">
+    <view class="card-title">请先登录</view>
+    <view class="muted">{{tx.guestTip}}</view>
+  </view>
+  <block wx:else>
+  <view class="card">
+    <view class="row"><view class="card-title">资料完整度</view><view class="pct">{{data.completeness}}%</view></view>
+    <view class="bar"><view class="bar-in" style="width:{{data.completeness}}%"></view></view>
+    <view class="muted">{{tx.tip}}</view>
+  </view>
+  <view class="card">
+    <view class="label">{{tx.name}}</view>
+    <input class="input" value="{{data.name}}" disabled />
+    <view class="label">{{tx.industry}}</view>
+    <input class="input" value="{{data.industry}}" bindinput="onIndustry" />
+    <view class="label">{{tx.scale}}</view>
+    <input class="input" value="{{data.scale}}" bindinput="onScale" />
+    <view class="label">{{tx.tags}}</view>
+    <view class="tags"><text class="tag" wx:for="{{data.tags}}" wx:key="*this">{{item}}</text></view>
+    <view class="tag add" bindtap="onAddTag">+ 添加标签</view>
+  </view>
+  <view class="btn" bindtap="onSave">{{tx.save}}</view>
+  </block>
+</view>

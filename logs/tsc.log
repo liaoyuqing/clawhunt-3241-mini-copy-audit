@@ -1,0 +1,4 @@
+﻿# npx tsc -p tsconfig.json --noEmit
+$ npx tsc -p tsconfig.json --noEmit
+EXIT=0
+（无输出 + EXIT=0 即通过；TypeScript 5.6.3）

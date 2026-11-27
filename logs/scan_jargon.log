@@ -1,0 +1,35 @@
+﻿内部词表条数 = 20
+命中的内部词条数 = 16
+词条级命中次数 = 38
+命中页面数 = 14
+
+| # | 内部词 | 命中页面 | 命中次数 | 上下文原文 | 处理方式 | 需产品确认 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | 线索 | pages/apply/index, pages/index/index, pages/profile/index | 3 | 线索已分配<br>我的线索<br>我的线索 | 直接替换 | 否 |
+| 2 | 公海 | (共享模块), pages/apply-detail/index, pages/index/index, pages/messages/index | 4 | 已进入公海<br>公海名单已更新，请尽快认领！<br>您的申请已进入公海，请尽快跟进 | 删除该词 | 否 |
+| 3 | 漏斗 | pages/match/index | 1 | 系统根据商机漏斗为你推荐 | 删除该词 | 否 |
+| 4 | 健康分 | pages/index/index, pages/profile/index | 2 | 健康分<br>健康分 | 直接替换 | 否 |
+| 5 | 北极星 | pages/about/index, pages/match/index | 2 | 我们的北极星：让每一次连接都发生<br>匹配度 {n}%（北极星指标加权） | 删除该词 | 否 |
+| 6 | 转化率 | pages/index/index | 1 | 本月转化率 | 删除该词 | 否 |
+| 7 | SOP | pages/apply-detail/index | 1 | SOP 第 3 步：电话回访 | 直接替换 | 否 |
+| 8 | 待办池 | pages/index/index | 1 | 待办池 | 直接替换 | 否 |
+| 9 | 资源对接 | (共享模块), subpkg/service/pages/consult/index | 3 | 资源对接咨询<br>产业资源对接会 · 智能制造专场<br>资源对接咨询 | 直接替换 | 否 |
+| 10 | 商机 | pages/apply-detail/index, pages/match/index, pages/messages/index, subpkg/me/pages/subscribe/index, subpkg/service/pages/demand/index | 5 | 商机已创建<br>已分配商机负责人<br>系统根据商机漏斗为你推荐 | 删除该词 | 否 |
+| 11 | 招商 | pages/apply-detail/index, pages/events/index, subpkg/service/pages/consult/index | 3 | 如需修改，请联系招商专员<br>…交后需求将进入需求池，由招商专员分配<br>招商专场 | 直接替换 | 是 |
+| 12 | 跟进记录 | (共享模块), pages/apply/index, pages/index/index, pages/profile/index, subpkg/service/pages/demand/index | 5 | 跟进记录<br>跟进记录<br>跟进记录 | 直接替换 | 否 |
+| 13 | 活跃度评分 | pages/directory/index, pages/profile/index | 2 | 活跃度评分<br>活跃度评分 | 保留 + 白话解释 | 是 |
+| 14 | 标签体系 | pages/directory/index, pages/profile/index, subpkg/me/pages/company/index | 3 | 标签体系<br>标签体系<br>标签体系 | 直接替换 | 否 |
+| 15 | 需求池 | subpkg/service/pages/consult/index | 1 | 提交后需求将进入需求池，由招商专员分配 | 直接替换 | 否 |
+| 16 | 私域 | （未命中） | 0 | - | 删除该词 | 否 |
+| 17 | 触达 | （未命中） | 0 | - | 直接替换 | 否 |
+| 18 | 认领 | pages/index/index | 1 | 公海名单已更新，请尽快认领！ | 删除该词 | 否 |
+| 19 | 打标 | （未命中） | 0 | - | 删除该词 | 否 |
+| 20 | 沉默客户 | （未命中） | 0 | - | 删除该词 | 是 |
+
+处理方式分布（按命中的词计）：
+  保留 + 白话解释    1
+  删除该词         6
+  直接替换         9
+需产品确认（命中且标记为是）：招商、活跃度评分
+
+写出 E:\AI接单\Clawhunt-5\delivery\work\3241\repo\logs\jargon.json

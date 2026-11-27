@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="card">
+    <view class="label">{{tx.fieldTitle}}</view>
+    <input class="input" placeholder="如：寻找 2000㎡ 标准厂房" bindinput="onTitle" />
+    <view class="label">{{tx.fieldDesc}}</view>
+    <textarea class="textarea" placeholder="{{tx.placeholder}}" bindinput="onDesc" maxlength="500" />
+    <view class="muted">已输入 {{descLen}}/500 字</view>
+  </view>
+  <view class="card">
+    <view class="muted">{{tx.tipPool}}</view>
+    <view class="muted" style="margin-top:12rpx">{{tx.sla}}</view>
+  </view>
+  <view class="btn" bindtap="onSubmit">{{tx.submit}}</view>
+</view>

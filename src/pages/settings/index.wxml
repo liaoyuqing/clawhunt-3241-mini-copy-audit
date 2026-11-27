@@ -1,0 +1,27 @@
+<view class="page">
+  <view wx:if="{{guest}}" class="card">
+    <view class="card-title">请先登录</view>
+    <view class="muted">{{tx.guestTip}}</view>
+  </view>
+  <block wx:else>
+  <view class="notice" wx:if="{{!subscribed}}">{{tx.notice}}</view>
+  <view class="card">
+    <view class="card-title">{{tx.phoneTitle}}</view>
+    <view class="muted">{{tx.phoneDesc}}</view>
+    <view class="btn" style="margin-top:24rpx" bindtap="onPhone">{{tx.confirm}}</view>
+  </view>
+  <view class="card">
+    <view class="row">
+      <view>
+        <view class="card-title">{{tx.subTitle}}</view>
+        <view class="muted">{{tx.subDesc}}</view>
+      </view>
+      <switch checked="{{subscribed}}" bindchange="onSwitch" color="#2b6b5f" />
+    </view>
+  </view>
+  <view class="card">
+    <view class="menu-item" bindtap="onPrivacy">{{tx.privacyTitle}}<text class="arrow">›</text></view>
+    <view class="menu-item" bindtap="onAbout">关于我们<text class="arrow">›</text></view>
+  </view>
+  </block>
+</view>

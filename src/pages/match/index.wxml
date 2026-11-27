@@ -1,0 +1,17 @@
+<view class="page">
+  <view class="h2">{{tx.title}}</view>
+  <view class="muted sub">{{tx.subtitle}}</view>
+  <view class="list-item" wx:for="{{list}}" wx:key="id">
+    <view class="title">{{item.title}}</view>
+    <view class="muted">{{item.from}}</view>
+    <view class="tags"><text class="tag" wx:for="{{item.tags}}" wx:for-item="tg" wx:key="*this">{{tg}}</text></view>
+    <view class="row">
+      <view class="muted">{{item.scoreText}}</view>
+      <view class="btn-sm" wx:if="{{!guest}}" bindtap="onApply">{{tx.apply}}</view>
+      <view class="btn-sm ghost" wx:else>登录后申请</view>
+    </view>
+  </view>
+  <view wx:if="{{list.length === 0}}" class="empty">{{tx.empty}}</view>
+  <view class="btn-ghost" bindtap="onRefresh">{{tx.refresh}}</view>
+  <view class="muted tip">{{tx.tip}}</view>
+</view>

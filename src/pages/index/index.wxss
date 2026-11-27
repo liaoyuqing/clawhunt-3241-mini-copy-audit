@@ -1,0 +1,9 @@
+.hero { padding: 16rpx 8rpx 28rpx; }
+.hero-name { font-size: 40rpx; font-weight: 600; }
+.hero-sub { color: #8a8f99; font-size: 24rpx; margin-top: 8rpx; }
+.search-box { background: #fff; border-radius: 44rpx; padding: 0 28rpx; margin-bottom: 20rpx; }
+.search { height: 76rpx; font-size: 26rpx; }
+.ico { font-size: 34rpx; color: #2b6b5f; margin-bottom: 6rpx; }
+.kpi { font-size: 34rpx; font-weight: 600; color: #2b6b5f; }
+.todo { display: flex; justify-content: space-between; padding: 16rpx 0; font-size: 26rpx; border-bottom: 1rpx solid #f0f1f2; }
+.banner { background: #eef3f1; }

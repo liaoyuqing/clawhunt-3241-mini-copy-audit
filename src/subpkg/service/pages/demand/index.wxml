@@ -1,0 +1,15 @@
+<view class="page">
+  <view class="card">
+    <view class="card-title">{{item.title}}</view>
+    <view class="row"><text class="tag">{{tx.status}}</text><text class="muted">{{tx.owner}}</text></view>
+  </view>
+  <view class="card">
+    <view class="card-title">{{tx.followTitle}}</view>
+    <view class="step" wx:for="{{item.follows}}" wx:key="*this">
+      <view class="dot"></view><view>{{item}}</view>
+    </view>
+    <view wx:if="{{item.follows.length === 0}}" class="empty">{{tx.empty}}</view>
+  </view>
+  <view class="muted hint">{{tx.hint}}</view>
+  <view class="btn" bindtap="onConfirm">{{tx.confirm}}</view>
+</view>

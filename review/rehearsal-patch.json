@@ -1,0 +1,42 @@
+[
+  {
+    "key": "index.notice",
+    "file": "locales/zh-CN/index.json",
+    "new": "有 3 条新的匹配机会，去看看"
+  },
+  {
+    "key": "index.kpi.health",
+    "file": "locales/zh-CN/index.json",
+    "new": "资料完整度"
+  },
+  {
+    "key": "match.subtitle",
+    "file": "locales/zh-CN/match.json",
+    "new": "根据你的行业与需求为你推荐"
+  },
+  {
+    "key": "index.todo.title",
+    "file": "locales/zh-CN/index.json",
+    "new": "待办事项"
+  },
+  {
+    "key": "applyDetail.step.pool",
+    "file": "locales/zh-CN/applyDetail.json",
+    "new": "等待平台为你分配顾问"
+  },
+  {
+    "key": "events.hot",
+    "file": "locales/zh-CN/events.json",
+    "new": "每场活动限 30 家企业，报满即止。"
+  },
+  {
+    "key": "settings.phone.desc",
+    "file": "locales/zh-CN/settings.json",
+    "new": "手机号仅用于接收活动与对接结果通知，可在设置中关闭。"
+  },
+  {
+    "key": "common.state.empty",
+    "file": "locales/zh-CN/common.json",
+    "new": "还没有内容，去「资源匹配」看看适合你的需求"
+  }
+]

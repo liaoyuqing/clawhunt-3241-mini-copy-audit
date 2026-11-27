@@ -1,0 +1,11 @@
+{
+  "common.app.name": "合序会员空间",
+  "common.action.confirm": "确定",
+  "common.action.cancel": "取消",
+  "common.action.save": "保存",
+  "common.action.submit": "提交",
+  "common.state.empty": "暂无数据",
+  "common.error.generic": "操作失败",
+  "common.error.system": "系统错误，请联系管理员",
+  "common.guest.tip": "登录后可查看完整会员信息"
+}

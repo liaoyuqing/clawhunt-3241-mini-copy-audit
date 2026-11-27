@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.pyc
+
+# 替换预演的词条副本，每次由 `python scripts/check_copy.py --rehearsal` 重新生成
+review/rehearsal/

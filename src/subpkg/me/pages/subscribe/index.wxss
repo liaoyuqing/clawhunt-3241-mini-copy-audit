@@ -1,0 +1,2 @@
+.item { padding: 24rpx 0; border-bottom: 1rpx solid #f0f1f2; font-size: 28rpx; }
+.note { text-align: center; margin: 16rpx 0 24rpx; }

@@ -1,0 +1,11 @@
+{
+  "directory.title": "会员名录",
+  "directory.filter.industry": "行业",
+  "directory.filter.region": "地区",
+  "directory.filter.tags": "标签体系",
+  "directory.card.action": "操作",
+  "directory.tip.mixed": "你可以在下方筛选中选择您关注的企业",
+  "directory.empty": "暂无数据",
+  "directory.count": "共 {n} 家会员企业",
+  "directory.score": "活跃度评分"
+}

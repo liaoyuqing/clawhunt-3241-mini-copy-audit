@@ -1,0 +1,1090 @@
+[
+ {
+  "page": "(共享模块)",
+  "text": "产业资源对接会 · 智能制造专场",
+  "suggest": "产业资源对接会（智能制造专场）",
+  "reason": "活动名里的「·」是后台拼接分隔符，且「资源对接」与小程序内「资源匹配」不同名",
+  "key": "硬编码 src/api/mock-data.ts:30",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "(共享模块)",
+  "text": "您的申请已进入公海，请尽快跟进",
+  "suggest": "你的申请正在等待顾问接单，平均 1 个工作日内回复你",
+  "reason": "「公海」是 CRM 内部客户池黑话，会员看到只会以为申请被丢掉了；同时混用「您」",
+  "key": "硬编码 src/api/mock-data.ts:36",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "cold",
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "(共享模块)",
+  "text": "本周有 2 条跟进记录待填写",
+  "suggest": "本周有 2 条沟通记录待补充",
+  "reason": "「跟进记录」是内部动作外露，会员会以为自己被记录在案",
+  "key": "硬编码 src/api/mock-data.ts:38",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/about/index",
+  "text": "我们的北极星：让每一次连接都发生",
+  "suggest": "让每一次对接都有回音",
+  "reason": "「北极星」是内部战略指标词，出现在对外 slogan 里等于把内部会投给会员看",
+  "key": "about.slogan",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply-detail/index",
+  "text": "商机已创建",
+  "suggest": "已为你建立对接记录",
+  "reason": "进度步骤写「商机已创建」，是 CRM 后台动作，会员视角下等于没发生",
+  "key": "applyDetail.step.opportunity",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply-detail/index",
+  "text": "已进入公海",
+  "suggest": "等待平台为你分配顾问",
+  "reason": "进度步骤直接写「公海」，会员会以为申请被弃置",
+  "key": "applyDetail.step.pool",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply-detail/index",
+  "text": "SOP 第 3 步：电话回访",
+  "suggest": "第 3 步：顾问电话回访",
+  "reason": "「SOP」是内部作业流程缩写，且「第 3 步」前面缺主语",
+  "key": "applyDetail.step.sop",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply-detail/index",
+  "text": "如需修改，请联系招商专员",
+  "suggest": "如需修改，请在「消息」里联系你的顾问",
+  "reason": "「招商专员」是内部岗位名，会员不知道该找谁、在哪找",
+  "key": "applyDetail.tip",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply/index",
+  "text": "跟进记录",
+  "suggest": "沟通记录",
+  "reason": "「跟进」是销售侧内部动作，会员看到会以为自己被人盯着催",
+  "key": "apply.item.follow",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply/index",
+  "text": "线索已分配",
+  "suggest": "已分配顾问",
+  "reason": "状态文案直接复用后台「线索已分配」的状态名，会员读不懂",
+  "key": "apply.item.status.lead",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/directory/index",
+  "text": "标签体系",
+  "suggest": "会员标签",
+  "reason": "「体系」是后台结构用词，会员只需要知道自己被打上了哪些标签",
+  "key": "directory.filter.tags",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/directory/index",
+  "text": "活跃度评分",
+  "suggest": "活跃度",
+  "reason": "「评分」在会员侧没有可感知的计分规则，且低分会让会员误以为自己被降级",
+  "key": "directory.score",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/events/index",
+  "text": "招商专场",
+  "suggest": "入驻专场",
+  "reason": "会员是入驻方，被叫成「招商」对象，视角错位",
+  "key": "events.tag.invest",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "本月转化率",
+  "suggest": "本月对接成功",
+  "reason": "「转化率」是销售考核指标，会员看到会以为自己在被统计业绩",
+  "key": "index.kpi.conversion",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "健康分",
+  "suggest": "资料完整度",
+  "reason": "「健康分」听起来像体检分或信用分，会员不知道分怎么来的、扣分会怎样",
+  "key": "index.kpi.health",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "公海名单已更新，请尽快认领！",
+  "suggest": "有 3 条新的匹配机会，去看看",
+  "reason": "一句话里塞了「公海」和「认领」两个内部抢单动作，还带命令式感叹号",
+  "key": "index.notice",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "cold",
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "我的线索",
+  "suggest": "我的申请",
+  "reason": "「线索」是 CRM 内部对会员申请的叫法，会员不会认为自己的申请叫线索",
+  "key": "index.quick.leads",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "待办池",
+  "suggest": "待办事项",
+  "reason": "「池」是内部队列隐喻，会员会以为自己被排在一个待处理池子里",
+  "key": "index.todo.title",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "填写 2 条跟进记录",
+  "suggest": "补充 2 条沟通记录",
+  "reason": "按钮与标题同时用「跟进记录」，且「填写」偏后台录入动作",
+  "key": "硬编码 src/pages/index/index.ts:37",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/match/index",
+  "text": "匹配度 {n}%（北极星指标加权）",
+  "suggest": "匹配度 {n}%",
+  "reason": "括号里写「北极星指标加权」，把内部指标算法直接印在会员面前",
+  "key": "match.score",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/match/index",
+  "text": "系统根据商机漏斗为你推荐",
+  "suggest": "根据你的行业与需求为你推荐",
+  "reason": "「商机漏斗」是内部看板名，出现在推荐说明里等于暴露后台逻辑；同时混用「你」",
+  "key": "match.subtitle",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon",
+   "pronoun"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/messages/index",
+  "text": "您的申请已进入公海，请尽快跟进",
+  "suggest": "你的申请正在等待顾问接单，平均 1 个工作日内回复你",
+  "reason": "「公海」是 CRM 内部客户池黑话，会员看到只会以为申请被丢掉了；同时混用「您」",
+  "key": "messages.item.pool",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "cold",
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/messages/index",
+  "text": "商机提醒",
+  "suggest": "匹配提醒",
+  "reason": "「商机」是销售视角的词，会员不愿意自己被当成商机",
+  "key": "messages.tab.opportunity",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/profile/index",
+  "text": "活跃度评分",
+  "suggest": "活跃度",
+  "reason": "「评分」在会员侧没有可感知的计分规则，且低分会让会员误以为自己被降级",
+  "key": "profile.kpi.activity",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/profile/index",
+  "text": "健康分",
+  "suggest": "资料完整度",
+  "reason": "「健康分」听起来像体检分或信用分，会员不知道分怎么来的、扣分会怎样",
+  "key": "profile.kpi.health",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/profile/index",
+  "text": "跟进记录",
+  "suggest": "沟通记录",
+  "reason": "「跟进」是销售侧内部动作，会员看到会以为自己被人盯着催",
+  "key": "profile.menu.follow",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/profile/index",
+  "text": "我的线索",
+  "suggest": "我的申请",
+  "reason": "「线索」是 CRM 内部对会员申请的叫法，会员不会认为自己的申请叫线索",
+  "key": "profile.menu.leads",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/profile/index",
+  "text": "标签体系",
+  "suggest": "会员标签",
+  "reason": "「体系」是后台结构用词，会员只需要知道自己被打上了哪些标签",
+  "key": "profile.menu.tags",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/company/index",
+  "text": "标签体系",
+  "suggest": "会员标签",
+  "reason": "「体系」是后台结构用词，会员只需要知道自己被打上了哪些标签",
+  "key": "company.field.tags",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/subscribe/index",
+  "text": "商机提醒",
+  "suggest": "匹配提醒",
+  "reason": "「商机」是销售视角的词，会员不愿意自己被当成商机",
+  "key": "subscribe.item.opportunity",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/consult/index",
+  "text": "提交后需求将进入需求池，由招商专员分配",
+  "suggest": "提交后 1 个工作日内，顾问会与你确认需求并开始匹配。",
+  "reason": "「需求池」「招商专员」两个内部词连用，会员既不知道池子是什么，也不知道找谁",
+  "key": "consult.tip.pool",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/consult/index",
+  "text": "资源对接咨询",
+  "suggest": "发起资源匹配",
+  "reason": "同一功能在小程序里被叫成「资源对接」和「资源匹配」两个名字，此处按主入口统一为「资源匹配」（本页出现 2 次）",
+  "key": "consult.title / 硬编码 src/subpkg/service/pages/consult/index.json:2",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 2
+ },
+ {
+  "page": "subpkg/service/pages/demand/index",
+  "text": "跟进记录",
+  "suggest": "沟通记录",
+  "reason": "「跟进」是销售侧内部动作，会员看到会以为自己被人盯着催",
+  "key": "demand.follow.title",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/demand/index",
+  "text": "已分配商机负责人",
+  "suggest": "已分配对接顾问",
+  "reason": "「商机负责人」是 CRM 字段名，会员看不懂这个角色是谁",
+  "key": "demand.owner",
+  "category": "内部术语",
+  "priority": "P1",
+  "tags": [
+   "jargon"
+  ],
+  "n": 1
+ },
+ {
+  "page": "(全页共用)",
+  "text": "确定",
+  "suggest": "保存修改",
+  "reason": "按钮用「确定」表达，属于语义为空的动作词，用户无法预判点击结果",
+  "key": "common.action.confirm",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply/index",
+  "text": "微信登录",
+  "suggest": "用微信登录",
+  "reason": "按钮缺少动词，读起来像个标签而不是动作",
+  "key": "硬编码 src/pages/apply/index.wxml:5",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/directory/index",
+  "text": "操作",
+  "suggest": "查看详情",
+  "reason": "按钮只写「操作」，是完全语义为空的按钮，用户必须点进去才知道做什么",
+  "key": "directory.card.action",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "确定",
+  "suggest": "查看匹配结果",
+  "reason": "主行动按钮写「确定」，用户点之前不知道会发生什么；按钮文案应直接说明结果",
+  "key": "index.cta.primary",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/index/index",
+  "text": "全部",
+  "suggest": "全部待办",
+  "reason": "筛选标签只写「全部」，脱离上下文时用户不知道筛选的是什么对象",
+  "key": "硬编码 src/pages/index/index.wxml:36",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/messages/index",
+  "text": "全部已读",
+  "suggest": "标记全部为已读",
+  "reason": "「全部已读」既可能是状态也可能是动作，缺动词，用户点了才知道",
+  "key": "messages.action.readall",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/settings/index",
+  "text": "确定",
+  "suggest": "开启订阅提醒",
+  "reason": "授权页的按钮写「确定」，没有说清开启的是什么，属于语义为空的按钮",
+  "key": "settings.subscribe.action",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/settings/index",
+  "text": "关于我们",
+  "suggest": "查看关于我们",
+  "reason": "列表项写成名词短语，与同页其他「动宾」条目不一致，且不像可点击项",
+  "key": "硬编码 src/pages/settings/index.wxml:24",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/agreement/index",
+  "text": "我已阅读并同意",
+  "suggest": "同意并继续",
+  "reason": "按钮以「我已阅读」开头，实际动作是同意并继续，动词与结果不对应",
+  "key": "agreement.action.agree",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/company/index",
+  "text": "+ 添加标签",
+  "suggest": "添加会员标签",
+  "reason": "符号 + 加名词，缺少动词；且「标签」前面没有限定，与后台「打标」同源",
+  "key": "硬编码 src/subpkg/me/pages/company/index.wxml:21",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/subscribe/index",
+  "text": "确定",
+  "suggest": "保存订阅设置",
+  "reason": "订阅设置页的确认按钮写「确定」，与右上角关闭无法区分",
+  "key": "subscribe.action.confirm",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/demand/index",
+  "text": "确定",
+  "suggest": "关注这条需求",
+  "reason": "需求详情页的按钮写「确定」，用户看不出这是「关注」这个动作",
+  "key": "demand.action.confirm",
+  "category": "按钮动词",
+  "priority": "P1",
+  "tags": [
+   "btn_nonverb"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/events/index",
+  "text": "报名后将订阅活动提醒，为了提供更好的服务",
+  "suggest": "报名后会给你发 1 条开场提醒，可在「设置与授权」随时关闭。",
+  "reason": "授权说明只有「为了提供更好的服务」，没写发什么、发几次、怎么关；订阅内容与频率全缺",
+  "key": "events.subscribe.tip",
+  "category": "授权与订阅",
+  "priority": "P1",
+  "tags": [
+   "auth_nofreq",
+   "auth_vague"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/settings/index",
+  "text": "为了提供更好的服务，我们需要获取您的手机号",
+  "suggest": "手机号只用于接收对接结果与活动通知，不会用于营销，可随时关闭。",
+  "reason": "授权说明只有「为了提供更好的服务」这一句空话，没写用途范围、保存期限和关闭方式",
+  "key": "settings.phone.desc",
+  "category": "授权与订阅",
+  "priority": "P1",
+  "tags": [
+   "auth_vague"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/subscribe/index",
+  "text": "为了提供更好的服务，请开启订阅消息",
+  "suggest": "开启后，有新的匹配或活动开始时给你发 1 条提醒，可随时关闭。",
+  "reason": "订阅说明没写发什么内容、多久发一次，用户无法判断开启后会收到多少条",
+  "key": "subscribe.tip",
+  "category": "授权与订阅",
+  "priority": "P1",
+  "tags": [
+   "auth_nofreq",
+   "auth_vague"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/events/index",
+  "text": "亲，名额有限哦！！！",
+  "suggest": "每场限 30 家企业，报满即止。",
+  "reason": "称呼「亲」+ 三个感叹号，语气过热；「名额有限」是催单话术，不如给具体数字",
+  "key": "events.hot",
+  "category": "语气",
+  "priority": "P1",
+  "tags": [
+   "overheat"
+  ],
+  "n": 1
+ },
+ {
+  "page": "(全页共用)",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮",
+  "key": "common.error.generic",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "(全页共用)",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "common.state.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply/index",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "apply.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply/index",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮",
+  "key": "硬编码 src/pages/apply/index.ts:32",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/directory/index",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "directory.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/directory/index",
+  "text": "加载失败",
+  "suggest": "没能加载出来，请下拉刷新重试",
+  "reason": "只说「加载失败」，不区分网络问题还是服务问题，也没给重试动作",
+  "key": "硬编码 src/pages/directory/index.ts:31",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/events/index",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "events.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/events/index",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮（本页出现 2 次）",
+  "key": "硬编码 src/pages/events/index.ts:23 / 硬编码 src/pages/events/index.ts:31",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 2
+ },
+ {
+  "page": "pages/index/index",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "index.todo.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/match/index",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "match.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/match/index",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮",
+  "key": "硬编码 src/pages/match/index.ts:34",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/messages/index",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "messages.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/messages/index",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮",
+  "key": "硬编码 src/pages/messages/index.ts:22",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/profile/index",
+  "text": "加载失败",
+  "suggest": "没能加载出来，请下拉刷新重试",
+  "reason": "只说「加载失败」，不区分网络问题还是服务问题，也没给重试动作",
+  "key": "硬编码 src/pages/profile/index.ts:38",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/settings/index",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮",
+  "key": "settings.error",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/company/index",
+  "text": "保存失败",
+  "suggest": "资料没能保存，请检查必填项后重试",
+  "reason": "只说「保存失败」，不提示可能是必填项缺失，也没给重试动作",
+  "key": "company.error.save",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/company/index",
+  "text": "标签库加载失败",
+  "suggest": "标签没能加载出来，请点「重试」",
+  "reason": "「标签库」是后台组件名，会员不知道那是什么；同时缺少重试动作",
+  "key": "硬编码 src/subpkg/me/pages/company/index.ts:26",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/subscribe/index",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮",
+  "key": "硬编码 src/subpkg/me/pages/subscribe/index.ts:38",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/consult/index",
+  "text": "操作失败",
+  "suggest": "没能保存，请再试一次；仍然不行的话点「联系客服」，我们会帮你处理",
+  "reason": "错误提示只有「操作失败」四个字：没说明失败原因、没给下一步、没有失联出口，用户只能反复点同一个按钮",
+  "key": "consult.error",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/demand/index",
+  "text": "暂无数据",
+  "suggest": "这里还没有内容。去「资源匹配」看看有没有适合你的需求",
+  "reason": "空态只有「暂无数据」，既不解释为什么空，也不告诉用户下一步能做什么，等于把用户堵在死页面",
+  "key": "demand.empty",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "empty"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/demand/index",
+  "text": "加载失败",
+  "suggest": "没能加载出来，请下拉刷新重试",
+  "reason": "只说「加载失败」，不区分网络问题还是服务问题，也没给重试动作",
+  "key": "硬编码 src/subpkg/service/pages/demand/index.ts:21",
+  "category": "错误与空态",
+  "priority": "P1",
+  "tags": [
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply/index",
+  "text": "催一下",
+  "suggest": "提醒顾问跟进",
+  "reason": "「催一下」是口语化的两个字，用户不确定催的是谁、会有什么后果",
+  "key": "apply.item.action",
+  "category": "按钮动词",
+  "priority": "P2",
+  "tags": [
+   "btn_vague"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/about/index",
+  "text": "版本 1.0.0, 更新于 2026-11",
+  "suggest": "版本 1.0.0，更新于 2026 年 11 月",
+  "reason": "中文句子里用半角逗号、且「2026-11」是后台字段格式，不符合会员端写法",
+  "key": "about.version",
+  "category": "标点与符号",
+  "priority": "P2",
+  "tags": [
+   "punct"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/match/index",
+  "text": "如匹配结果不符合预期, 请联系您的专属顾问",
+  "suggest": "如果推荐不合适，可以在「消息」里告诉你的顾问",
+  "reason": "半角逗号混用；「专属顾问」是新概念，前面页面没出现过，会员不知道是谁",
+  "key": "match.tip",
+  "category": "标点与符号",
+  "priority": "P2",
+  "tags": [
+   "pronoun",
+   "punct"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/service/pages/consult/index",
+  "text": "请尽量描述清楚, 我们会尽快为您匹配资源",
+  "suggest": "越具体越容易匹配，例如面积、行业、预算和期望落地时间。",
+  "reason": "输入框占位符里用半角逗号；「描述清楚」是要求而非帮助，没给填写示例",
+  "key": "consult.placeholder.desc",
+  "category": "标点与符号",
+  "priority": "P2",
+  "tags": [
+   "punct"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/directory/index",
+  "text": "你可以在下方筛选中选择您关注的企业",
+  "suggest": "你可以在下方筛选里选择关注的企业",
+  "reason": "同一句里「你」「您」混用",
+  "key": "directory.tip.mixed",
+  "category": "语气一致性",
+  "priority": "P2",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/profile/index",
+  "text": "你还没有登录，请先登录您的账号",
+  "suggest": "登录后可查看你的申请与资料",
+  "reason": "一句话里「你」「您」混用；且只说「没有登录」，没说登录能得到什么",
+  "key": "profile.guest",
+  "category": "语气一致性",
+  "priority": "P2",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/agreement/index",
+  "text": "欢迎使用合序会员空间。我们非常重视您的个人信息保护。",
+  "suggest": "欢迎使用合序会员空间。我们按《隐私保护指引》处理你的个人信息。",
+  "reason": "全文其余段落用「你」，此处用「您」；且「非常重视」是空承诺，没有指向可查的指引",
+  "key": "agreement.p1",
+  "category": "语气一致性",
+  "priority": "P2",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/agreement/index",
+  "text": "为了向您提供服务，我们会收集您的设备信息、位置信息与通讯录权限。",
+  "suggest": "为了向你提供服务，我们会收集设备信息与位置信息；通讯录权限只在你主动授权时读取。",
+  "reason": "「您」与全文「你」不一致；且把「通讯录权限」和常规信息并列，没有说明是单独授权",
+  "key": "agreement.p2",
+  "category": "语气一致性",
+  "priority": "P2",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/agreement/index",
+  "text": "你可以在设置中关闭部分权限，关闭后可能影响功能使用。",
+  "suggest": "你可以在「设置与授权」里关闭部分权限，关闭后对应功能将不可用。",
+  "reason": "前半句用「你」后半句用「您」；「设置」没有指到具体入口页名，「可能影响」含糊",
+  "key": "agreement.p3",
+  "category": "语气一致性",
+  "priority": "P2",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1
+ },
+ {
+  "page": "subpkg/me/pages/agreement/index",
+  "text": "我们可能将您的信息共享给合作伙伴，以提供更完整的服务。",
+  "suggest": "我们不会把你的信息共享给第三方，除非取得你的单独同意。",
+  "reason": "「可能共享」+「您」双重问题：既与另外三段的人称不一致，又给出了不确定的授权预期",
+  "key": "agreement.p4",
+  "category": "语气一致性",
+  "priority": "P2",
+  "tags": [
+   "pronoun"
+  ],
+  "n": 1
+ },
+ {
+  "page": "(全页共用)",
+  "text": "系统错误，请联系管理员",
+  "suggest": "系统暂时不可用，请稍后重试；仍未恢复可以在「消息」里找在线客服",
+  "reason": "把内部角色「管理员」暴露给会员，会员既不知道管理员是谁也联系不上，等于没有出口",
+  "key": "common.error.system",
+  "category": "错误与空态",
+  "priority": "P2",
+  "tags": [
+   "err_internal",
+   "err_nonext"
+  ],
+  "n": 1
+ },
+ {
+  "page": "pages/apply-detail/index",
+  "text": "系统错误，请联系管理员",
+  "suggest": "系统暂时不可用，请稍后重试；仍未恢复可以在「消息」里找在线客服",
+  "reason": "把内部角色「管理员」暴露给会员，会员既不知道管理员是谁也联系不上，等于没有出口",
+  "key": "applyDetail.error",
+  "category": "错误与空态",
+  "priority": "P2",
+  "tags": [
+   "err_internal",
+   "err_nonext"
+  ],
+  "n": 1
+ }
+]

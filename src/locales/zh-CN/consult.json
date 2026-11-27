@@ -1,0 +1,11 @@
+{
+  "consult.title": "资源对接咨询",
+  "consult.field.title": "需求标题",
+  "consult.field.desc": "需求描述",
+  "consult.placeholder.desc": "请尽量描述清楚, 我们会尽快为您匹配资源",
+  "consult.tip.pool": "提交后需求将进入需求池，由招商专员分配",
+  "consult.action.submit": "提交",
+  "consult.success": "提交成功",
+  "consult.error": "操作失败",
+  "consult.sla": "您的需求将在 3 个工作日内响应。"
+}

@@ -1,0 +1,16 @@
+﻿页面路径,页面名,所属分包,是否游客可见,是否已走查
+pages/index/index,index,main,否,是
+pages/directory/index,directory,main,是,是
+pages/match/index,match,main,是,是
+pages/apply/index,apply,main,否,是
+pages/apply-detail/index,apply-detail,main,否,是
+pages/events/index,events,main,是,是
+pages/messages/index,messages,main,否,是
+pages/profile/index,profile,main,否,是
+pages/settings/index,settings,main,否,是
+pages/about/index,about,main,是,是
+subpkg/service/pages/consult/index,consult,service,否,是
+subpkg/service/pages/demand/index,demand,service,否,是
+subpkg/me/pages/company/index,company,me,否,是
+subpkg/me/pages/subscribe/index,subscribe,me,否,是
+subpkg/me/pages/agreement/index,agreement,me,是,是

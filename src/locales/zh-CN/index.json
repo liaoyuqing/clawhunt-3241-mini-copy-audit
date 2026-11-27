@@ -1,0 +1,17 @@
+{
+  "index.greeting": "您好，欢迎回来",
+  "index.guest.greeting": "欢迎来到合序会员空间",
+  "index.notice": "公海名单已更新，请尽快认领！",
+  "index.search.placeholder": "搜索会员企业、资源",
+  "index.quick.directory": "会员名录",
+  "index.quick.match": "资源匹配",
+  "index.quick.events": "活动报名",
+  "index.quick.leads": "我的线索",
+  "index.kpi.health": "健康分",
+  "index.kpi.conversion": "本月转化率",
+  "index.todo.title": "待办池",
+  "index.todo.empty": "暂无数据",
+  "index.cta.primary": "确定",
+  "index.banner.title": "本期资源速递",
+  "index.banner.desc": "3 家会员企业发布了新的配套需求"
+}

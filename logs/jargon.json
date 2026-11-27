@@ -1,0 +1,425 @@
+{
+  "terms_total": 20,
+  "terms_hit": 16,
+  "hits_total": 38,
+  "pages": [
+    "(共享模块)",
+    "pages/about/index",
+    "pages/apply-detail/index",
+    "pages/apply/index",
+    "pages/directory/index",
+    "pages/events/index",
+    "pages/index/index",
+    "pages/match/index",
+    "pages/messages/index",
+    "pages/profile/index",
+    "subpkg/me/pages/company/index",
+    "subpkg/me/pages/subscribe/index",
+    "subpkg/service/pages/consult/index",
+    "subpkg/service/pages/demand/index"
+  ],
+  "detail": [
+    {
+      "term": "线索",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/apply/index",
+          "key": "apply.item.status.lead",
+          "text": "线索已分配",
+          "context": "线索已分配",
+          "source": "src/locales/zh-CN/apply.json:6"
+        },
+        {
+          "page": "pages/index/index",
+          "key": "index.quick.leads",
+          "text": "我的线索",
+          "context": "我的线索",
+          "source": "src/locales/zh-CN/index.json:9"
+        },
+        {
+          "page": "pages/profile/index",
+          "key": "profile.menu.leads",
+          "text": "我的线索",
+          "context": "我的线索",
+          "source": "src/locales/zh-CN/profile.json:6"
+        }
+      ]
+    },
+    {
+      "term": "公海",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/apply-detail/index",
+          "key": "applyDetail.step.pool",
+          "text": "已进入公海",
+          "context": "已进入公海",
+          "source": "src/locales/zh-CN/applyDetail.json:4"
+        },
+        {
+          "page": "pages/index/index",
+          "key": "index.notice",
+          "text": "公海名单已更新，请尽快认领！",
+          "context": "公海名单已更新，请尽快认领！",
+          "source": "src/locales/zh-CN/index.json:4"
+        },
+        {
+          "page": "pages/messages/index",
+          "key": "messages.item.pool",
+          "text": "您的申请已进入公海，请尽快跟进",
+          "context": "您的申请已进入公海，请尽快跟进",
+          "source": "src/locales/zh-CN/messages.json:6"
+        },
+        {
+          "page": "(共享模块)",
+          "key": "硬编码 src/api/mock-data.ts:36",
+          "text": "您的申请已进入公海，请尽快跟进",
+          "context": "您的申请已进入公海，请尽快跟进",
+          "source": "src/api/mock-data.ts:36"
+        }
+      ]
+    },
+    {
+      "term": "漏斗",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/match/index",
+          "key": "match.subtitle",
+          "text": "系统根据商机漏斗为你推荐",
+          "context": "系统根据商机漏斗为你推荐",
+          "source": "src/locales/zh-CN/match.json:3"
+        }
+      ]
+    },
+    {
+      "term": "健康分",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/index/index",
+          "key": "index.kpi.health",
+          "text": "健康分",
+          "context": "健康分",
+          "source": "src/locales/zh-CN/index.json:10"
+        },
+        {
+          "page": "pages/profile/index",
+          "key": "profile.kpi.health",
+          "text": "健康分",
+          "context": "健康分",
+          "source": "src/locales/zh-CN/profile.json:3"
+        }
+      ]
+    },
+    {
+      "term": "北极星",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/about/index",
+          "key": "about.slogan",
+          "text": "我们的北极星：让每一次连接都发生",
+          "context": "我们的北极星：让每一次连接都发生",
+          "source": "src/locales/zh-CN/about.json:3"
+        },
+        {
+          "page": "pages/match/index",
+          "key": "match.score",
+          "text": "匹配度 {n}%（北极星指标加权）",
+          "context": "匹配度 {n}%（北极星指标加权）",
+          "source": "src/locales/zh-CN/match.json:4"
+        }
+      ]
+    },
+    {
+      "term": "转化率",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/index/index",
+          "key": "index.kpi.conversion",
+          "text": "本月转化率",
+          "context": "本月转化率",
+          "source": "src/locales/zh-CN/index.json:11"
+        }
+      ]
+    },
+    {
+      "term": "SOP",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/apply-detail/index",
+          "key": "applyDetail.step.sop",
+          "text": "SOP 第 3 步：电话回访",
+          "context": "SOP 第 3 步：电话回访",
+          "source": "src/locales/zh-CN/applyDetail.json:6"
+        }
+      ]
+    },
+    {
+      "term": "待办池",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/index/index",
+          "key": "index.todo.title",
+          "text": "待办池",
+          "context": "待办池",
+          "source": "src/locales/zh-CN/index.json:12"
+        }
+      ]
+    },
+    {
+      "term": "资源对接",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "subpkg/service/pages/consult/index",
+          "key": "consult.title",
+          "text": "资源对接咨询",
+          "context": "资源对接咨询",
+          "source": "src/locales/zh-CN/consult.json:2"
+        },
+        {
+          "page": "(共享模块)",
+          "key": "硬编码 src/api/mock-data.ts:30",
+          "text": "产业资源对接会 · 智能制造专场",
+          "context": "产业资源对接会 · 智能制造专场",
+          "source": "src/api/mock-data.ts:30"
+        },
+        {
+          "page": "subpkg/service/pages/consult/index",
+          "key": "硬编码 src/subpkg/service/pages/consult/index.json:2",
+          "text": "资源对接咨询",
+          "context": "资源对接咨询",
+          "source": "src/subpkg/service/pages/consult/index.json:2"
+        }
+      ]
+    },
+    {
+      "term": "商机",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/apply-detail/index",
+          "key": "applyDetail.step.opportunity",
+          "text": "商机已创建",
+          "context": "商机已创建",
+          "source": "src/locales/zh-CN/applyDetail.json:5"
+        },
+        {
+          "page": "subpkg/service/pages/demand/index",
+          "key": "demand.owner",
+          "text": "已分配商机负责人",
+          "context": "已分配商机负责人",
+          "source": "src/locales/zh-CN/demand.json:4"
+        },
+        {
+          "page": "pages/match/index",
+          "key": "match.subtitle",
+          "text": "系统根据商机漏斗为你推荐",
+          "context": "系统根据商机漏斗为你推荐",
+          "source": "src/locales/zh-CN/match.json:3"
+        },
+        {
+          "page": "pages/messages/index",
+          "key": "messages.tab.opportunity",
+          "text": "商机提醒",
+          "context": "商机提醒",
+          "source": "src/locales/zh-CN/messages.json:4"
+        },
+        {
+          "page": "subpkg/me/pages/subscribe/index",
+          "key": "subscribe.item.opportunity",
+          "text": "商机提醒",
+          "context": "商机提醒",
+          "source": "src/locales/zh-CN/subscribe.json:6"
+        }
+      ]
+    },
+    {
+      "term": "招商",
+      "action": "直接替换",
+      "need_confirm": "是",
+      "hits": [
+        {
+          "page": "pages/apply-detail/index",
+          "key": "applyDetail.tip",
+          "text": "如需修改，请联系招商专员",
+          "context": "如需修改，请联系招商专员",
+          "source": "src/locales/zh-CN/applyDetail.json:8"
+        },
+        {
+          "page": "subpkg/service/pages/consult/index",
+          "key": "consult.tip.pool",
+          "text": "提交后需求将进入需求池，由招商专员分配",
+          "context": "…交后需求将进入需求池，由招商专员分配",
+          "source": "src/locales/zh-CN/consult.json:6"
+        },
+        {
+          "page": "pages/events/index",
+          "key": "events.tag.invest",
+          "text": "招商专场",
+          "context": "招商专场",
+          "source": "src/locales/zh-CN/events.json:3"
+        }
+      ]
+    },
+    {
+      "term": "跟进记录",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/apply/index",
+          "key": "apply.item.follow",
+          "text": "跟进记录",
+          "context": "跟进记录",
+          "source": "src/locales/zh-CN/apply.json:7"
+        },
+        {
+          "page": "subpkg/service/pages/demand/index",
+          "key": "demand.follow.title",
+          "text": "跟进记录",
+          "context": "跟进记录",
+          "source": "src/locales/zh-CN/demand.json:5"
+        },
+        {
+          "page": "pages/profile/index",
+          "key": "profile.menu.follow",
+          "text": "跟进记录",
+          "context": "跟进记录",
+          "source": "src/locales/zh-CN/profile.json:7"
+        },
+        {
+          "page": "(共享模块)",
+          "key": "硬编码 src/api/mock-data.ts:38",
+          "text": "本周有 2 条跟进记录待填写",
+          "context": "本周有 2 条跟进记录待填写",
+          "source": "src/api/mock-data.ts:38"
+        },
+        {
+          "page": "pages/index/index",
+          "key": "硬编码 src/pages/index/index.ts:37",
+          "text": "填写 2 条跟进记录",
+          "context": "填写 2 条跟进记录",
+          "source": "src/pages/index/index.ts:37"
+        }
+      ]
+    },
+    {
+      "term": "活跃度评分",
+      "action": "保留 + 白话解释",
+      "need_confirm": "是",
+      "hits": [
+        {
+          "page": "pages/directory/index",
+          "key": "directory.score",
+          "text": "活跃度评分",
+          "context": "活跃度评分",
+          "source": "src/locales/zh-CN/directory.json:10"
+        },
+        {
+          "page": "pages/profile/index",
+          "key": "profile.kpi.activity",
+          "text": "活跃度评分",
+          "context": "活跃度评分",
+          "source": "src/locales/zh-CN/profile.json:4"
+        }
+      ]
+    },
+    {
+      "term": "标签体系",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "subpkg/me/pages/company/index",
+          "key": "company.field.tags",
+          "text": "标签体系",
+          "context": "标签体系",
+          "source": "src/locales/zh-CN/company.json:7"
+        },
+        {
+          "page": "pages/directory/index",
+          "key": "directory.filter.tags",
+          "text": "标签体系",
+          "context": "标签体系",
+          "source": "src/locales/zh-CN/directory.json:5"
+        },
+        {
+          "page": "pages/profile/index",
+          "key": "profile.menu.tags",
+          "text": "标签体系",
+          "context": "标签体系",
+          "source": "src/locales/zh-CN/profile.json:8"
+        }
+      ]
+    },
+    {
+      "term": "需求池",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "subpkg/service/pages/consult/index",
+          "key": "consult.tip.pool",
+          "text": "提交后需求将进入需求池，由招商专员分配",
+          "context": "提交后需求将进入需求池，由招商专员分配",
+          "source": "src/locales/zh-CN/consult.json:6"
+        }
+      ]
+    },
+    {
+      "term": "私域",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": []
+    },
+    {
+      "term": "触达",
+      "action": "直接替换",
+      "need_confirm": "否",
+      "hits": []
+    },
+    {
+      "term": "认领",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": [
+        {
+          "page": "pages/index/index",
+          "key": "index.notice",
+          "text": "公海名单已更新，请尽快认领！",
+          "context": "公海名单已更新，请尽快认领！",
+          "source": "src/locales/zh-CN/index.json:4"
+        }
+      ]
+    },
+    {
+      "term": "打标",
+      "action": "删除该词",
+      "need_confirm": "否",
+      "hits": []
+    },
+    {
+      "term": "沉默客户",
+      "action": "删除该词",
+      "need_confirm": "是",
+      "hits": []
+    }
+  ]
+}
